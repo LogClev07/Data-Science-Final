@@ -1,0 +1,151 @@
+﻿date,time,transaction_type,location,amount_usd,remaining_balance_usd,source_pdf
+2025-08-28,19:00:00,debit,BbOne Qdoba Mexican Eats Qdoba Mexican Eats,-12.81,762.81,edee_01.png
+2025-08-30,12:52:00,debit,BbOne Pita Pit Pita Pit,-17.6,780.41,edee_02.png
+2025-09-07,13:45:00,debit,BbOne Pita Pit Pita Pit,-14.6,795.01,edee_02.png
+2025-09-08,13:26:00,debit,BbOne Uoni Bubble Tea BDB Uoni Bubble Tea,-7.68,802.69,edee_02.png
+2025-09-10,17:09:00,debit,UD Iggys Market @ Iggys,-7.18,809.87,edee_02.png
+2025-09-12,01:24:00,debit,BbOne Domino's Domino's 2,-5.44,815.31,edee_02.png
+2025-09-13,00:30:00,debit,BbOne Domino's Domino's 2,-18.85,834.16,edee_02.png
+2025-09-13,16:11:00,debit,UD Iggys Market @ Iggys 2,-3.69,837.85,edee_02.png
+2025-09-18,23:49:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-6,843.85,edee_02.png
+2025-09-19,17:49:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-4,847.85,edee_02.png
+2025-09-20,15:02:00,debit,BbOne Qdoba Mexican Eats Qdoba Mexican Eats,-12.26,860.11,edee_02.png
+2025-09-21,16:10:00,debit,UD Iggys Market @ Iggys 2,-6.58,866.69,edee_02.png
+2025-09-22,15:12:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-6,872.69,edee_02.png
+2025-09-23,11:59:00,debit,UD Iggys Market @ Iggys 2,-5.99,878.68,edee_02.png
+2025-09-25,14:03:00,debit,UD Cog COG Residence Dining 3,-14.1,892.78,edee_02.png
+2025-09-25,18:34:00,debit,BbOne Uoni Bubble Tea BDB Uoni Bubble Tea,-9.48,902.26,edee_02.png
+2025-09-26,13:06:00,debit,UD Iggys Market @ Iggys 2,-3.99,906.25,edee_03.png
+2025-09-26,18:49:00,debit,BbOne Sonic Sonic,-3.27,909.52,edee_03.png
+2025-09-29,12:27:00,debit,UD Qdoba HC Qdoba,-14.4,923.92,edee_03.png
+2025-10-01,18:05:00,debit,UD Bulldog Bulldog CPOS 2,-15.38,939.3,edee_03.png
+2025-10-09,14:04:00,debit,UD Qdoba HC Qdoba,-5.65,944.95,edee_03.png
+2025-10-12,13:38:00,debit,BbOne Frugals BDB Frugals,-13.01,957.96,edee_03.png
+2025-10-15,15:34:00,debit,UD Qdoba HC Qdoba,-3.95,961.91,edee_03.png
+2025-10-19,12:45:00,debit,UD MCCARTHEY ATHLETIC CENTER MAC Concessions,-12,973.91,edee_03.png
+2025-10-19,16:41:00,debit,BbOne Uoni Bubble Tea BDB Uoni Bubble Tea,-9.48,983.39,edee_03.png
+2025-10-19,17:53:00,debit,BbOne Caruso's Caruso's,-10.36,993.75,edee_03.png
+2025-10-20,20:25:00,debit,BbOne McDonald's McDonald's Walk-up,-27.4,1021.15,edee_03.png
+2025-10-27,12:22:00,debit,UD Qdoba HC Qdoba,-11.75,1032.9,edee_03.png
+2025-10-29,15:45:00,debit,UD Qdoba HC Qdoba,-11.75,1044.65,edee_03.png
+2025-10-30,12:13:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-2.25,1046.9,edee_03.png
+2025-10-30,14:28:00,debit,UD Qdoba HC Qdoba,-11.75,1058.65,edee_03.png
+2025-11-04,12:53:00,debit,BbOne Thomas Hammer BDB Thomas Hammer - Jepson,-18.27,1076.92,edee_04.png
+2025-11-06,22:31:00,debit,BbOne Sonic Sonic,-13.4,1090.32,edee_04.png
+2025-11-07,17:55:00,debit,UD Qdoba HC Qdoba,-11.75,1102.07,edee_04.png
+2025-11-08,16:19:00,debit,UD Iggys Market @ Iggys 2,-6,1108.07,edee_04.png
+2025-11-10,11:06:00,debit,BbOne Thomas Hammer BDB Thomas Hammer - Jepson,-11.4,1119.47,edee_04.png
+2025-11-10,15:34:00,debit,UD Qdoba HC Qdoba,-11.75,1131.22,edee_04.png
+2025-11-12,15:30:00,debit,BbOne Thomas Hammer BDB Thomas Hammer - Jepson,-7.09,1138.31,edee_04.png
+2025-11-17,13:15:00,debit,UD Iggys Market @ Iggys 2,-4.2,1142.51,edee_04.png
+2025-11-17,15:37:00,debit,UD Qdoba HC Qdoba,-11.75,1154.26,edee_04.png
+2025-11-21,11:05:00,debit,BbOne Thomas Hammer BDB Thomas Hammer - Jepson,-7.36,1161.62,edee_04.png
+2025-11-21,23:58:00,debit,BbOne McDonald's McDonald's Walk-up,-8.47,1170.09,edee_04.png
+2025-11-23,19:23:00,debit,BbOne Uoni Bubble Tea BDB Uoni Bubble Tea,-8.06,1178.15,edee_04.png
+2025-11-24,11:05:00,debit,BbOne Thomas Hammer BDB Thomas Hammer - Jepson,-7.36,1185.51,edee_04.png
+2025-11-25,11:48:00,debit,BbOne Thomas Hammer BDB Thomas Hammer - Jepson,-9.95,1195.46,edee_04.png
+2025-12-01,21:26:00,debit,UD Iggys Market @ Iggys 2,-2,1197.46,edee_04.png
+2025-12-04,14:00:00,debit,UD Qdoba HC Qdoba,-11.75,1209.21,edee_05.png
+2025-12-04,22:08:00,debit,BbOne FroyoEarth Froyo Earth - Hamilton,-5.5,1214.71,edee_05.png
+2025-12-05,10:33:00,debit,BbOne Thomas Hammer BDB Thomas Hammer - Jepson,-9.16,1223.87,edee_05.png
+2025-12-06,14:57:00,debit,BbOne Arctos coffee Arctos Coffee,-6.54,1230.41,edee_05.png
+2025-12-10,13:39:00,debit,UD Qdoba HC Qdoba,-11.75,1242.16,edee_05.png
+2025-12-11,18:26:00,debit,BbOne Otori Sushi Otori Sushi,-19.64,1261.8,edee_05.png
+2025-12-11,19:50:00,debit,BbOne FroyoEarth Froyo Earth - Hamilton,-7,1268.8,edee_05.png
+2026-01-06,13:54:00,credit,Card Office MPP TIA,750,2018.8,edee_05.png
+2026-01-12,11:17:00,debit,BbOne Arctos coffee Arctos Coffee,-14.11,2032.91,edee_05.png
+2026-01-14,10:58:00,debit,BbOne Thomas Hammer BDB Thomas Hammer - Jepson,-7.04,2039.95,edee_05.png
+2026-01-16,11:17:00,debit,BbOne Thomas Hammer BDB Thomas Hammer - Jepson,-7.04,2046.99,edee_05.png
+2026-01-21,17:28:00,debit,UD MCCARTHEY ATHLETIC CENTER MAC Concessions,-11.5,2058.49,edee_05.png
+2026-01-22,15:04:00,debit,BbOne Thomas Hammer BDB Thomas Hammer - Jepson,-14.4,2072.89,edee_05.png
+2026-01-23,11:01:00,debit,BbOne Thomas Hammer BDB Thomas Hammer - Jepson,-6.6,2079.49,edee_05.png
+2026-01-24,16:30:00,debit,UD MCCARTHEY ATHLETIC CENTER MAC Concessions,-5,2084.49,edee_05.png
+2026-01-25,13:24:00,debit,BbOne Arctos coffee Arctos Coffee,-6.54,2091.03,edee_06.png
+2026-01-25,13:36:00,debit,BbOne Arctos coffee Arctos Coffee,-6,2097.03,edee_06.png
+2026-01-26,11:58:00,debit,UD Qdoba HC Qdoba,-12.35,2109.38,edee_06.png
+2026-01-28,11:19:00,debit,BbOne Thomas Hammer BDB Thomas Hammer - Jepson,-2.13,2111.51,edee_06.png
+2026-01-28,16:25:00,debit,UD Qdoba HC Qdoba,-5.95,2117.46,edee_06.png
+2026-01-29,11:47:00,debit,UD Qdoba HC Qdoba,-12.65,2130.11,edee_06.png
+2026-01-30,12:19:00,debit,BbOne Pita Pit Pita Pit,-14.6,2144.71,edee_06.png
+2026-01-31,00:59:00,debit,BbOne Domino's Domino's Mission,-5.44,2150.15,edee_06.png
+2026-02-02,09:11:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-2.75,2152.9,edee_06.png
+2026-02-02,12:32:00,debit,UD Qdoba HC Qdoba,-12.35,2165.25,edee_06.png
+2026-02-02,16:06:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-2.25,2167.5,edee_06.png
+2026-02-03,10:24:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-2.75,2170.25,edee_06.png
+2026-02-03,10:24:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-4.5,2174.75,edee_06.png
+2026-02-04,12:54:00,debit,UD Qdoba HC Qdoba,-12.35,2187.1,edee_06.png
+2026-02-04,16:35:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-2.75,2189.85,edee_06.png
+2026-02-04,22:22:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-3.25,2193.1,edee_08.png
+2026-02-05,10:54:00,debit,BbOne Arctos coffee Arctos Coffee,-11.99,2205.09,edee_08.png
+2026-02-05,13:43:00,debit,BbOne Arctos coffee Arctos Coffee,-6,2211.09,edee_08.png
+2026-02-06,09:02:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-3.5,2214.59,edee_08.png
+2026-02-06,19:43:00,debit,BbOne Otori Sushi Otori Sushi,-36,2250.59,edee_08.png
+2026-02-06,20:55:00,debit,BbOne FroyoEarth Froyo Earth - Hamilton,-6.78,2257.37,edee_08.png
+2026-02-07,14:00:00,debit,BbOne Arctos coffee Arctos Coffee,-12.54,2269.91,edee_07.png
+2026-02-08,19:21:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-2.75,2272.66,edee_07.png
+2026-02-08,21:12:00,debit,BbOne FroyoEarth Froyo Earth - Hamilton,-5.62,2278.28,edee_07.png
+2026-02-10,09:28:00,debit,UD Iggys Market @ Iggys 2,-5.8,2284.08,edee_07.png
+2026-02-10,15:27:00,debit,UD Qdoba HC Qdoba,-11.65,2295.73,edee_07.png
+2026-02-10,22:28:00,debit,UD Iggys Market @ Iggys Kiosk 2,-3,2298.73,edee_07.png
+2026-02-14,13:44:00,debit,BbOne Pita Pit Pita Pit,-14.6,2313.33,edee_07.png
+2026-02-14,14:40:00,debit,BbOne Arctos coffee Arctos Coffee,-6.54,2319.87,edee_07.png
+2026-02-15,21:35:00,debit,BbOne Houston TX Hot Chicken BDB Houston TX Hot Chicken,-14.27,2334.14,edee_09.png
+2026-02-16,12:43:00,debit,BbOne Arctos coffee Arctos Coffee,-13.62,2347.76,edee_09.png
+2026-02-16,16:44:00,debit,BbOne Arctos coffee Arctos Coffee,-7.63,2355.39,edee_09.png
+2026-02-17,21:07:00,debit,_ UD Iggys Market @ Iggys 2,-4.9,2360.29,edee_09.png
+2026-02-18,08:54:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-4.5,2364.79,edee_09.png
+2026-02-18,09:08:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-2.75,2367.54,edee_09.png
+2026-02-18,21:01:00,debit,UD Iggys Market @ Iggys 2,-2.6,2370.14,edee_09.png
+2026-02-19,09:52:00,debit,BbOne Arctos coffee Arctos Coffee,-14.17,2384.31,edee_09.png
+2026-02-19,21:49:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-4,2388.31,edee_09.png
+2026-02-20,13:12:00,debit,BbOne Uoni Bubble Tea BDB Uoni Bubble Tea,-8.99,2397.3,edee_09.png
+2026-02-20,22:02:00,debit,BbOne FroyoEarth Froyo Earth - Hamilton,-5.02,2402.32,edee_09.png
+2026-02-21,12:53:00,debit,BbOne Arctos coffee Arctos Coffee,-16.72,2419.04,edee_09.png
+2026-02-22,14:58:00,debit,BbOne Arctos coffee Arctos Coffee,-14.72,2433.76,edee_09.png
+2026-02-23,16:33:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-2.75,2436.51,edee_09.png
+2026-02-24,18:39:00,debit,BbOne Otori Sushi Otori Sushi,-16.37,2452.88,edee_09.png
+2026-02-24,19:40:00,debit,BbOne Uoni Bubble Tea BDB Uoni Bubble Tea,-10.3,2463.18,edee_10.png
+2026-02-25,14:23:00,debit,UD Qdoba HC Qdoba,-12.35,2475.53,edee_10.png
+2026-02-26,19:50:00,debit,BbOne Domino's Domino's Mission,-19.63,2495.16,edee_10.png
+2026-02-27,13:09:00,debit,UD Iggys Market @ Iggys 2,-2.6,2497.76,edee_10.png
+2026-03-02,12:49:00,debit,UD Qdoba HC Qdoba,-12.35,2510.11,edee_10.png
+2026-03-02,14:22:00,debit,UD Iggys Market @ Iggys 2,-4.2,2514.31,edee_10.png
+2026-03-03,18:56:00,debit,UD Bulldog Bulldog CPOS 2,-11.3,2525.61,edee_10.png
+2026-03-05,09:53:00,debit,BbOne Arctos coffee Arctos Coffee,-8.18,2533.79,edee_10.png
+2026-03-06,12:28:00,debit,BbOne Arctos coffee Arctos Coffee,-14.72,2548.51,edee_10.png
+2026-03-14,18:16:00,debit,BbOne Otori Sushi Otori Sushi,-17.46,2565.97,edee_10.png
+2026-03-15,12:27:00,debit,BbOne Arctos coffee Arctos Coffee,-13.62,2579.59,edee_10.png
+2026-03-15,17:04:00,debit,BbOne Arctos coffee Arctos Coffee,-6.54,2586.13,edee_10.png
+2026-03-17,12:06:00,debit,UD Qdoba HC Qdoba,-12.35,2598.48,edee_10.png
+2026-03-18,18:57:00,debit,BbOne Otori Sushi Otori Sushi,-16.37,2614.85,edee_10.png
+2026-03-19,09:55:00,debit,BbOne Arctos coffee Arctos Coffee,-8.18,2623.03,edee_10.png
+2026-03-19,09:57:00,debit,BbOne Arctos coffee Arctos Coffee,-4.9,2627.93,edee_11.png
+2026-03-20,21:12:00,debit,BbOne MOD Pizza MOD Pizza,-14.39,2642.32,edee_11.png
+2026-03-22,14:52:00,debit,BbOne Arctos coffee Arctos Coffee,-14.17,2656.49,edee_11.png
+2026-03-23,10:03:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-3.5,2659.99,edee_11.png
+2026-03-23,15:21:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-2.75,2662.74,edee_11.png
+2026-03-23,15:41:00,debit,UD Qdoba HC Qdoba,-12.35,2675.09,edee_11.png
+2026-03-23,16:24:00,debit,UD Iggys Market @ Iggys 2,-4.2,2679.29,edee_11.png
+2026-03-24,13:50:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-4.5,2683.79,edee_11.png
+2026-03-25,19:49:00,debit,BbOne Otori Sushi Otori Sushi,-16.37,2700.16,edee_11.png
+2026-03-26,10:05:00,debit,BbOne Arctos coffee Arctos Coffee,-16.35,2716.51,edee_11.png
+2026-03-28,13:42:00,debit,BbOne Arctos coffee Arctos Coffee,-14.99,2731.5,edee_11.png
+2026-03-28,14:46:00,debit,BbOne Arctos coffee Arctos Coffee,-6,2737.5,edee_11.png
+2026-03-29,13:58:00,debit,BbOne Arctos coffee Arctos Coffee,-14.99,2752.49,edee_11.png
+2026-03-29,17:07:00,debit,BbOne Arctos coffee Arctos Coffee,-12.54,2765.03,edee_11.png
+2026-03-30,14:26:00,debit,UD Qdoba HC Qdoba,-12.35,2777.38,edee_11.png
+2026-03-30,20:54:00,debit,UD Iggys Market @ Iggys 2,-4,2781.38,edee_12.png
+2026-04-02,15:24:00,debit,UD Iggys Market @ Iggys 2,-6.2,2787.58,edee_12.png
+2026-04-03,16:38:00,debit,Follett TIA Follett TIA,-48.03,2835.61,edee_12.png
+2026-04-05,15:44:00,debit,BbOne Arctos coffee Arctos Coffee,-14.99,2850.6,edee_12.png
+2026-04-05,16:34:00,debit,BbOne Arctos coffee Arctos Coffee,-1,2851.6,edee_12.png
+2026-04-07,16:52:00,debit,UD Qdoba HC Qdoba,-6.55,2858.15,edee_12.png
+2026-04-08,17:12:00,debit,UD Iggys Market @ Iggys 2,-5.7,2863.85,edee_12.png
+2026-04-09,10:51:00,debit,BbOne Arctos coffee Arctos Coffee,-14.17,2878.02,edee_12.png
+2026-04-09,17:00:00,debit,UD Iggys Market @ Iggys 2,-7.7,2885.72,edee_12.png
+2026-04-10,12:42:00,debit,UD Qdoba HC Qdoba,-15.1,2900.82,edee_12.png
+2026-04-11,13:30:00,debit,BbOne Arctos coffee Arctos Coffee,-7.63,2908.45,edee_12.png
+2026-04-11,15:44:00,debit,BbOne Arctos coffee Arctos Coffee,-6.81,2915.26,edee_12.png
+2026-04-12,13:22:00,debit,BbOne Arctos coffee Arctos Coffee,-14.44,2929.7,edee_12.png
+2026-04-12,20:46:00,debit,UD Sodexo Vending API Sodexo Vending API 2,-2.75,2932.45,edee_12.png
+2026-04-13,17:05:00,debit,UD Iggys Market @ Iggys 2,-7.6,2940.05,edee_12.png
