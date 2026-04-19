@@ -1,124 +1,124 @@
-date,time,transaction_type,location,amount_usd,remaining_balance_usd
-2025-09-05,17:10:00,debit,ud bulldog bulldog cpos,-12.38,856.86
-2025-09-05,20:14:00,debit,bbone froyoearth froyo,-5.58,851.28
-2025-09-06,17:30:00,debit,bbone safeway bdb,-22.14,829.14
-2025-09-10,19:48:00,debit,bbone jimmy john's,-15.25,813.89
-2025-09-14,12:59:00,debit,starbucks,-11.6,802.29
-2025-09-17,16:59:00,debit,ud bulldog bulldog cpos,-5.49,796.8
-2025-09-19,10:18:00,debit,arctos coffee,-17.4,779.4
-2025-09-19,19:46:00,debit,bbone sonic sonic,-13.13,766.27
-2025-09-21,14:42:00,debit,bbone urm cash &,-45.88,720.39
-2025-09-22,14:09:00,debit,thomas hammer,-8.18,712.21
-2025-09-24,09:26:00,debit,arctos coffee,-8.08,704.13
-2025-09-24,10:13:00,debit,arctos coffee,-6.27,697.86
-2025-09-30,09:27:00,debit,thomas hammer,-8.18,689.68
-2025-09-30,17:14:00,debit,bbone safeway bdb,-53.6,636.08
-2025-10-01,17:28:00,debit,ud bulldog bulldog cpos,-9.39,626.69
-2025-10-06,14:27:00,debit,thomas hammer,-7.36,619.33
-2025-10-08,17:11:00,debit,ud bulldog bulldog cpos,-6.99,612.34
-2025-10-10,19:10:00,debit,bbone sonic sonic,-14.87,597.47
-2025-10-10,20:12:00,debit,transact payments,-100.0,497.47
-2025-10-13,09:27:00,debit,arctos coffee,-16.35,481.12
-2025-10-15,13:58:00,debit,thomas hammer,-8.18,472.94
-2025-10-15,17:25:00,debit,ud bulldog bulldog cpos,-4.0,468.94
-2025-10-21,09:27:00,debit,arctos coffee,-13.62,455.32
-2025-10-22,19:48:00,debit,bbone froyoearth froyo,-6.13,449.19
-2025-10-25,13:13:00,debit,arctos coffee,-7.08,442.11
-2025-10-25,16:50:00,debit,bbone caruso's caruso's,-18.64,423.47
-2025-10-26,16:49:00,debit,bbone safeway bdb,-12.59,410.88
-2025-10-29,09:14:00,debit,arctos coffee,-40.15,370.73
-2025-10-29,17:04:00,debit,ud bulldog bulldog cpos,-12.3,358.43
-2025-10-30,17:08:00,debit,bbone urm cash &,-15.15,343.28
-2025-11-01,13:23:00,debit,arctos coffee,-13.08,330.2
-2025-11-03,14:22:00,debit,thomas hammer,-8.67,321.53
-2025-11-04,09:19:00,debit,thomas hammer,-8.18,313.35
-2025-11-07,14:13:00,debit,thomas hammer,-5.73,307.62
-2025-11-07,19:47:00,debit,bbone qdoba mexican,-1.39,306.23
-2025-11-09,13:30:00,debit,arctos coffee,-22.62,283.61
-2025-11-11,18:34:00,debit,bbone urm cash &,-48.09,235.52
-2025-11-12,14:18:00,debit,thomas hammer,-6.71,228.81
-2025-11-14,10:54:00,debit,arctos coffee,-14.62,214.19
-2025-11-14,20:00:00,debit,bbone jimmy john's,-16.33,197.86
-2025-11-15,13:07:00,debit,arctos coffee,-28.7,169.16
-2025-11-17,13:59:00,debit,thomas hammer,-6.16,163.0
-2025-11-19,14:22:00,debit,thomas hammer,-7.26,155.74
-2025-11-19,17:04:00,debit,ud bulldog bulldog cpos,-9.3,146.44
-2025-11-20,15:56:00,debit,bbone safeway bdb,-33.0,113.44
-2025-12-01,14:12:00,debit,thomas hammer,-7.26,106.18
-2025-12-02,09:19:00,debit,arctos coffee,-13.62,92.56
-2025-12-03,13:59:00,debit,thomas hammer,-7.26,85.3
-2025-12-03,16:58:00,debit,ud bulldog bulldog cpos,-9.3,76.0
-2025-12-04,12:30:00,debit,ud qudoba hc qdoba,-12.75,63.25
-2025-12-04,21:53:00,debit,bbone froyoearth froyo,-6.61,56.64
-2025-12-05,20:01:00,debit,bbone otori sushi otori,-26.18,30.46
-2025-12-06,14:23:00,debit,arctos coffee,-14.08,16.38
-2025-12-10,10:58:00,debit,arctos coffee,-13.54,2.84
-2026-01-06,13:53:00,credit,card office mpp tia,-900.0,902.84
-2026-01-12,10:30:00,debit,arctos coffee,-15.62,887.22
-2026-01-12,16:56:00,debit,bbone urm cash &,-21.25,865.97
-2026-01-14,10:57:00,debit,thomas hammer,-7.58,858.39
-2026-01-16,11:14:00,debit,thomas hammer,-7.04,851.35
-2026-01-20,13:50:00,debit,thomas hammer,-6.82,844.53
-2026-01-22,09:26:00,debit,arctos coffee,-13.08,831.45
-2026-01-23,10:59:00,debit,thomas hammer,-7.64,823.81
-2026-01-23,19:49:00,debit,bbone otori sushi otori,-16.37,807.44
-2026-01-23,20:51:00,debit,bbone froyoearth froyo,-5.82,801.62
-2026-01-24,13:41:00,debit,bbone clarks fork bdb,-22.23,779.39
-2026-01-24,15:41:00,debit,bbone urm cash &,-23.53,755.86
-2026-01-24,16:02:00,debit,bbone safeway bdb,-14.97,740.89
-2026-01-25,12:49:00,debit,arctos coffee,-12.54,728.35
-2026-01-26,21:02:00,debit,bbone froyoearth froyo,-5.1,723.25
-2026-01-27,15:27:00,debit,thomas hammer,-7.26,715.99
-2026-01-28,11:17:00,debit,thomas hammer,-7.26,708.73
-2026-01-29,13:52:00,debit,thomas hammer,-7.26,701.47
-2026-01-30,12:10:00,debit,bbone pita pit pita pit,-13.47,688.0
-2026-01-31,10:38:00,debit,arctos coffee,-11.44,676.56
-2026-01-31,20:03:00,debit,ud mccarthey,-7.0,669.56
-2026-02-02,12:51:00,debit,ud qudoba hc qdoba,-13.35,656.21
-2026-02-02,14:23:00,debit,thomas hammer,-7.26,648.95
-2026-02-02,20:58:00,debit,bbone safeway bdb,-16.2,632.75
-2026-02-03,15:31:00,debit,thomas hammer,-6.27,626.48
-2026-02-04,12:52:00,debit,ud qudoba hc qdoba,-13.35,613.13
-2026-02-05,10:55:00,debit,arctos coffee,-13.08,600.05
-2026-02-07,21:12:00,debit,bbone domino's mission,-10.35,589.7
-2026-02-10,19:33:00,debit,ud mccarthey,-7.0,582.7
-2026-02-11,14:15:00,debit,thomas hammer,-6.27,576.43
-2026-02-11,19:27:00,debit,ud iggys market @ iggys,-8.7,567.73
-2026-02-12,10:01:00,debit,arctos coffee,-13.08,554.65
-2026-02-13,11:20:00,debit,starbucks,-4.95,549.7
-2026-02-16,19:09:00,debit,bbone dinardi's pizza,-23.11,526.59
-2026-02-17,15:32:00,debit,starbucks,-4.95,521.64
-2026-02-17,21:08:00,debit,ud iggys market @ iggys,-2.9,518.74
-2026-02-18,11:22:00,debit,starbucks,-4.95,513.79
-2026-02-18,21:01:00,debit,ud iggys market @ iggys,-2.9,510.89
-2026-02-19,09:51:00,debit,arctos coffee,-12.54,498.35
-2026-02-20,13:12:00,debit,bbone uoni bubble tea,-9.7,488.65
-2026-02-20,22:02:00,debit,bbone froyoearth froyo,-6.3,482.35
-2026-02-20,23:00:00,debit,bbone domino's mission,-14.39,467.96
-2026-02-21,12:56:00,debit,arctos coffee,-6.54,461.42
-2026-02-22,14:56:00,debit,arctos coffee,-12.54,448.88
-2026-02-24,15:37:00,debit,starbucks,-5.25,443.63
-2026-02-24,18:40:00,debit,bbone otori sushi otori,-16.37,427.26
-2026-02-24,19:37:00,debit,bbone uoni bubble tea,-8.5,418.76
-2026-02-25,13:19:00,debit,starbucks,-5.25,413.51
-2026-02-26,11:00:00,debit,arctos coffee,-7.08,406.43
-2026-02-26,11:25:00,debit,arctos coffee,-6.0,400.43
-2026-02-26,15:34:00,debit,starbucks,-5.25,395.18
-2026-02-26,19:47:00,debit,bbone domino's mission,-10.35,384.83
-2026-02-27,13:21:00,debit,starbucks,-4.95,379.88
-2026-02-28,14:30:00,debit,arctos coffee,-6.54,373.34
-2026-03-01,13:16:00,debit,bbone clarks fork bdb,-13.29,360.05
-2026-03-01,20:17:00,debit,bbone qdoba mexican,-14.55,345.5
-2026-03-02,17:37:00,debit,bbone urm cash &,-21.56,323.94
-2026-03-02,18:01:00,debit,bbone safeway bdb,-27.91,296.03
-2026-03-03,18:56:00,debit,ud bulldog bulldog cpos,-12.4,283.63
-2026-03-05,09:51:00,debit,arctos coffee,-6.54,277.09
-2026-03-06,12:26:00,debit,arctos coffee,-13.08,264.01
-2026-03-15,13:27:00,debit,starbucks,-5.25,258.76
-2026-03-17,15:37:00,debit,starbucks,-5.25,253.51
-2026-03-18,18:57:00,debit,bbone otori sushi otori,-20.18,233.33
-2026-03-18,20:25:00,debit,bbone uoni bubble tea,-9.05,224.28
-2026-03-19,09:55:00,debit,arctos coffee,-12.54,211.74
-2026-03-20,13:25:00,debit,starbucks,-5.25,206.49
-2026-03-20,21:09:00,debit,bbone mod pizza,-18.42,188.07
-2026-03-21,11:33:00,debit,starbucks,-9.2,178.87
+date,time,transaction_type,location,amount_usd
+2025-09-05,17:10:00,debit,ud bulldog bulldog cpos,-12.38
+2025-09-05,20:14:00,debit,bbone froyoearth froyo,-5.58
+2025-09-06,17:30:00,debit,bbone safeway bdb,-22.14
+2025-09-10,19:48:00,debit,bbone jimmy john's,-15.25
+2025-09-14,12:59:00,debit,starbucks,-11.6
+2025-09-17,16:59:00,debit,ud bulldog bulldog cpos,-5.49
+2025-09-19,10:18:00,debit,arctos coffee,-17.4
+2025-09-19,19:46:00,debit,bbone sonic sonic,-13.13
+2025-09-21,14:42:00,debit,bbone urm cash &,-45.88
+2025-09-22,14:09:00,debit,thomas hammer,-8.18
+2025-09-24,09:26:00,debit,arctos coffee,-8.08
+2025-09-24,10:13:00,debit,arctos coffee,-6.27
+2025-09-30,09:27:00,debit,thomas hammer,-8.18
+2025-09-30,17:14:00,debit,bbone safeway bdb,-53.6
+2025-10-01,17:28:00,debit,ud bulldog bulldog cpos,-9.39
+2025-10-06,14:27:00,debit,thomas hammer,-7.36
+2025-10-08,17:11:00,debit,ud bulldog bulldog cpos,-6.99
+2025-10-10,19:10:00,debit,bbone sonic sonic,-14.87
+2025-10-10,20:12:00,debit,transact payments,-100.0
+2025-10-13,09:27:00,debit,arctos coffee,-16.35
+2025-10-15,13:58:00,debit,thomas hammer,-8.18
+2025-10-15,17:25:00,debit,ud bulldog bulldog cpos,-4.0
+2025-10-21,09:27:00,debit,arctos coffee,-13.62
+2025-10-22,19:48:00,debit,bbone froyoearth froyo,-6.13
+2025-10-25,13:13:00,debit,arctos coffee,-7.08
+2025-10-25,16:50:00,debit,bbone caruso's caruso's,-18.64
+2025-10-26,16:49:00,debit,bbone safeway bdb,-12.59
+2025-10-29,09:14:00,debit,arctos coffee,-40.15
+2025-10-29,17:04:00,debit,ud bulldog bulldog cpos,-12.3
+2025-10-30,17:08:00,debit,bbone urm cash &,-15.15
+2025-11-01,13:23:00,debit,arctos coffee,-13.08
+2025-11-03,14:22:00,debit,thomas hammer,-8.67
+2025-11-04,09:19:00,debit,thomas hammer,-8.18
+2025-11-07,14:13:00,debit,thomas hammer,-5.73
+2025-11-07,19:47:00,debit,bbone qdoba mexican,-1.39
+2025-11-09,13:30:00,debit,arctos coffee,-22.62
+2025-11-11,18:34:00,debit,bbone urm cash &,-48.09
+2025-11-12,14:18:00,debit,thomas hammer,-6.71
+2025-11-14,10:54:00,debit,arctos coffee,-14.62
+2025-11-14,20:00:00,debit,bbone jimmy john's,-16.33
+2025-11-15,13:07:00,debit,arctos coffee,-28.7
+2025-11-17,13:59:00,debit,thomas hammer,-6.16
+2025-11-19,14:22:00,debit,thomas hammer,-7.26
+2025-11-19,17:04:00,debit,ud bulldog bulldog cpos,-9.3
+2025-11-20,15:56:00,debit,bbone safeway bdb,-33.0
+2025-12-01,14:12:00,debit,thomas hammer,-7.26
+2025-12-02,09:19:00,debit,arctos coffee,-13.62
+2025-12-03,13:59:00,debit,thomas hammer,-7.26
+2025-12-03,16:58:00,debit,ud bulldog bulldog cpos,-9.3
+2025-12-04,12:30:00,debit,ud qudoba hc qdoba,-12.75
+2025-12-04,21:53:00,debit,bbone froyoearth froyo,-6.61
+2025-12-05,20:01:00,debit,bbone otori sushi otori,-26.18
+2025-12-06,14:23:00,debit,arctos coffee,-14.08
+2025-12-10,10:58:00,debit,arctos coffee,-13.54
+2026-01-06,13:53:00,credit,card office mpp tia,-900.0
+2026-01-12,10:30:00,debit,arctos coffee,-15.62
+2026-01-12,16:56:00,debit,bbone urm cash &,-21.25
+2026-01-14,10:57:00,debit,thomas hammer,-7.58
+2026-01-16,11:14:00,debit,thomas hammer,-7.04
+2026-01-20,13:50:00,debit,thomas hammer,-6.82
+2026-01-22,09:26:00,debit,arctos coffee,-13.08
+2026-01-23,10:59:00,debit,thomas hammer,-7.64
+2026-01-23,19:49:00,debit,bbone otori sushi otori,-16.37
+2026-01-23,20:51:00,debit,bbone froyoearth froyo,-5.82
+2026-01-24,13:41:00,debit,bbone clarks fork bdb,-22.23
+2026-01-24,15:41:00,debit,bbone urm cash &,-23.53
+2026-01-24,16:02:00,debit,bbone safeway bdb,-14.97
+2026-01-25,12:49:00,debit,arctos coffee,-12.54
+2026-01-26,21:02:00,debit,bbone froyoearth froyo,-5.1
+2026-01-27,15:27:00,debit,thomas hammer,-7.26
+2026-01-28,11:17:00,debit,thomas hammer,-7.26
+2026-01-29,13:52:00,debit,thomas hammer,-7.26
+2026-01-30,12:10:00,debit,bbone pita pit pita pit,-13.47
+2026-01-31,10:38:00,debit,arctos coffee,-11.44
+2026-01-31,20:03:00,debit,ud mccarthey,-7.0
+2026-02-02,12:51:00,debit,ud qudoba hc qdoba,-13.35
+2026-02-02,14:23:00,debit,thomas hammer,-7.26
+2026-02-02,20:58:00,debit,bbone safeway bdb,-16.2
+2026-02-03,15:31:00,debit,thomas hammer,-6.27
+2026-02-04,12:52:00,debit,ud qudoba hc qdoba,-13.35
+2026-02-05,10:55:00,debit,arctos coffee,-13.08
+2026-02-07,21:12:00,debit,bbone domino's mission,-10.35
+2026-02-10,19:33:00,debit,ud mccarthey,-7.0
+2026-02-11,14:15:00,debit,thomas hammer,-6.27
+2026-02-11,19:27:00,debit,ud iggys market @ iggys,-8.7
+2026-02-12,10:01:00,debit,arctos coffee,-13.08
+2026-02-13,11:20:00,debit,starbucks,-4.95
+2026-02-16,19:09:00,debit,bbone dinardi's pizza,-23.11
+2026-02-17,15:32:00,debit,starbucks,-4.95
+2026-02-17,21:08:00,debit,ud iggys market @ iggys,-2.9
+2026-02-18,11:22:00,debit,starbucks,-4.95
+2026-02-18,21:01:00,debit,ud iggys market @ iggys,-2.9
+2026-02-19,09:51:00,debit,arctos coffee,-12.54
+2026-02-20,13:12:00,debit,bbone uoni bubble tea,-9.7
+2026-02-20,22:02:00,debit,bbone froyoearth froyo,-6.3
+2026-02-20,23:00:00,debit,bbone domino's mission,-14.39
+2026-02-21,12:56:00,debit,arctos coffee,-6.54
+2026-02-22,14:56:00,debit,arctos coffee,-12.54
+2026-02-24,15:37:00,debit,starbucks,-5.25
+2026-02-24,18:40:00,debit,bbone otori sushi otori,-16.37
+2026-02-24,19:37:00,debit,bbone uoni bubble tea,-8.5
+2026-02-25,13:19:00,debit,starbucks,-5.25
+2026-02-26,11:00:00,debit,arctos coffee,-7.08
+2026-02-26,11:25:00,debit,arctos coffee,-6.0
+2026-02-26,15:34:00,debit,starbucks,-5.25
+2026-02-26,19:47:00,debit,bbone domino's mission,-10.35
+2026-02-27,13:21:00,debit,starbucks,-4.95
+2026-02-28,14:30:00,debit,arctos coffee,-6.54
+2026-03-01,13:16:00,debit,bbone clarks fork bdb,-13.29
+2026-03-01,20:17:00,debit,bbone qdoba mexican,-14.55
+2026-03-02,17:37:00,debit,bbone urm cash &,-21.56
+2026-03-02,18:01:00,debit,bbone safeway bdb,-27.91
+2026-03-03,18:56:00,debit,ud bulldog bulldog cpos,-12.4
+2026-03-05,09:51:00,debit,arctos coffee,-6.54
+2026-03-06,12:26:00,debit,arctos coffee,-13.08
+2026-03-15,13:27:00,debit,starbucks,-5.25
+2026-03-17,15:37:00,debit,starbucks,-5.25
+2026-03-18,18:57:00,debit,bbone otori sushi otori,-20.18
+2026-03-18,20:25:00,debit,bbone uoni bubble tea,-9.05
+2026-03-19,09:55:00,debit,arctos coffee,-12.54
+2026-03-20,13:25:00,debit,starbucks,-5.25
+2026-03-20,21:09:00,debit,bbone mod pizza,-18.42
+2026-03-21,11:33:00,debit,starbucks,-9.2
