@@ -1,274 +1,274 @@
-date,time,transaction_type,location,amount_usd,remaining_balance_usd,person,DateTime,hour,day_of_week,is_weekend,is_coffee,time_rounded,together
-2025-09-05,17:10:00,debit,ud bulldog bulldog cpos,-12.38,856.86,Logan,2025-09-05 17:10:00,17,Friday,False,False,2025-09-05 17:00:00,False
-2025-09-05,20:14:00,debit,bbone froyoearth froyo,-5.58,851.28,Logan,2025-09-05 20:14:00,20,Friday,False,False,2025-09-05 20:00:00,False
-2025-09-06,17:30:00,debit,bbone safeway bdb,-22.14,829.14,Logan,2025-09-06 17:30:00,17,Saturday,True,False,2025-09-06 17:30:00,False
-2025-09-10,19:48:00,debit,bbone jimmy john's,-15.25,813.89,Logan,2025-09-10 19:48:00,19,Wednesday,False,False,2025-09-10 19:30:00,False
-2025-09-14,12:59:00,debit,starbucks,-11.6,802.29,Logan,2025-09-14 12:59:00,12,Sunday,True,True,2025-09-14 12:30:00,False
-2025-09-17,16:59:00,debit,ud bulldog bulldog cpos,-5.49,796.8,Logan,2025-09-17 16:59:00,16,Wednesday,False,False,2025-09-17 16:30:00,False
-2025-09-19,10:18:00,debit,arctos coffee,-17.4,779.4,Logan,2025-09-19 10:18:00,10,Friday,False,True,2025-09-19 10:00:00,False
-2025-09-19,19:46:00,debit,bbone sonic sonic,-13.13,766.27,Logan,2025-09-19 19:46:00,19,Friday,False,False,2025-09-19 19:30:00,False
-2025-09-21,14:42:00,debit,bbone urm cash &,-45.88,720.39,Logan,2025-09-21 14:42:00,14,Sunday,True,False,2025-09-21 14:30:00,False
-2025-09-22,14:09:00,debit,thomas hammer,-8.18,712.21,Logan,2025-09-22 14:09:00,14,Monday,False,True,2025-09-22 14:00:00,False
-2025-09-24,09:26:00,debit,arctos coffee,-8.08,704.13,Logan,2025-09-24 09:26:00,9,Wednesday,False,True,2025-09-24 09:00:00,False
-2025-09-24,10:13:00,debit,arctos coffee,-6.27,697.86,Logan,2025-09-24 10:13:00,10,Wednesday,False,True,2025-09-24 10:00:00,False
-2025-09-30,09:27:00,debit,thomas hammer,-8.18,689.68,Logan,2025-09-30 09:27:00,9,Tuesday,False,True,2025-09-30 09:00:00,False
-2025-09-30,17:14:00,debit,bbone safeway bdb,-53.6,636.08,Logan,2025-09-30 17:14:00,17,Tuesday,False,False,2025-09-30 17:00:00,False
-2025-10-01,17:28:00,debit,ud bulldog bulldog cpos,-9.39,626.69,Logan,2025-10-01 17:28:00,17,Wednesday,False,False,2025-10-01 17:00:00,False
-2025-10-06,14:27:00,debit,thomas hammer,-7.36,619.33,Logan,2025-10-06 14:27:00,14,Monday,False,True,2025-10-06 14:00:00,False
-2025-10-08,17:11:00,debit,ud bulldog bulldog cpos,-6.99,612.34,Logan,2025-10-08 17:11:00,17,Wednesday,False,False,2025-10-08 17:00:00,False
-2025-10-10,19:10:00,debit,bbone sonic sonic,-14.87,597.47,Logan,2025-10-10 19:10:00,19,Friday,False,False,2025-10-10 19:00:00,False
-2025-10-10,20:12:00,debit,transact payments,-100.0,497.47,Logan,2025-10-10 20:12:00,20,Friday,False,False,2025-10-10 20:00:00,False
-2025-10-13,09:27:00,debit,arctos coffee,-16.35,481.12,Logan,2025-10-13 09:27:00,9,Monday,False,True,2025-10-13 09:00:00,False
-2025-10-15,13:58:00,debit,thomas hammer,-8.18,472.94,Logan,2025-10-15 13:58:00,13,Wednesday,False,True,2025-10-15 13:30:00,False
-2025-10-15,17:25:00,debit,ud bulldog bulldog cpos,-4.0,468.94,Logan,2025-10-15 17:25:00,17,Wednesday,False,False,2025-10-15 17:00:00,False
-2025-10-21,09:27:00,debit,arctos coffee,-13.62,455.32,Logan,2025-10-21 09:27:00,9,Tuesday,False,True,2025-10-21 09:00:00,False
-2025-10-22,19:48:00,debit,bbone froyoearth froyo,-6.13,449.19,Logan,2025-10-22 19:48:00,19,Wednesday,False,False,2025-10-22 19:30:00,False
-2025-10-25,13:13:00,debit,arctos coffee,-7.08,442.11,Logan,2025-10-25 13:13:00,13,Saturday,True,True,2025-10-25 13:00:00,False
-2025-10-25,16:50:00,debit,bbone caruso's caruso's,-18.64,423.47,Logan,2025-10-25 16:50:00,16,Saturday,True,False,2025-10-25 16:30:00,False
-2025-10-26,16:49:00,debit,bbone safeway bdb,-12.59,410.88,Logan,2025-10-26 16:49:00,16,Sunday,True,False,2025-10-26 16:30:00,False
-2025-10-29,09:14:00,debit,arctos coffee,-40.15,370.73,Logan,2025-10-29 09:14:00,9,Wednesday,False,True,2025-10-29 09:00:00,False
-2025-10-29,17:04:00,debit,ud bulldog bulldog cpos,-12.3,358.43,Logan,2025-10-29 17:04:00,17,Wednesday,False,False,2025-10-29 17:00:00,False
-2025-10-30,17:08:00,debit,bbone urm cash &,-15.15,343.28,Logan,2025-10-30 17:08:00,17,Thursday,False,False,2025-10-30 17:00:00,False
-2025-11-01,13:23:00,debit,arctos coffee,-13.08,330.2,Logan,2025-11-01 13:23:00,13,Saturday,True,True,2025-11-01 13:00:00,False
-2025-11-03,14:22:00,debit,thomas hammer,-8.67,321.53,Logan,2025-11-03 14:22:00,14,Monday,False,True,2025-11-03 14:00:00,False
-2025-11-04,09:19:00,debit,thomas hammer,-8.18,313.35,Logan,2025-11-04 09:19:00,9,Tuesday,False,True,2025-11-04 09:00:00,False
-2025-11-07,14:13:00,debit,thomas hammer,-5.73,307.62,Logan,2025-11-07 14:13:00,14,Friday,False,True,2025-11-07 14:00:00,False
-2025-11-07,19:47:00,debit,bbone qdoba mexican,-1.39,306.23,Logan,2025-11-07 19:47:00,19,Friday,False,False,2025-11-07 19:30:00,False
-2025-11-09,13:30:00,debit,arctos coffee,-22.62,283.61,Logan,2025-11-09 13:30:00,13,Sunday,True,True,2025-11-09 13:30:00,False
-2025-11-11,18:34:00,debit,bbone urm cash &,-48.09,235.52,Logan,2025-11-11 18:34:00,18,Tuesday,False,False,2025-11-11 18:30:00,False
-2025-11-12,14:18:00,debit,thomas hammer,-6.71,228.81,Logan,2025-11-12 14:18:00,14,Wednesday,False,True,2025-11-12 14:00:00,False
-2025-11-14,10:54:00,debit,arctos coffee,-14.62,214.19,Logan,2025-11-14 10:54:00,10,Friday,False,True,2025-11-14 10:30:00,False
-2025-11-14,20:00:00,debit,bbone jimmy john's,-16.33,197.86,Logan,2025-11-14 20:00:00,20,Friday,False,False,2025-11-14 20:00:00,False
-2025-11-15,13:07:00,debit,arctos coffee,-28.7,169.16,Logan,2025-11-15 13:07:00,13,Saturday,True,True,2025-11-15 13:00:00,False
-2025-11-17,13:59:00,debit,thomas hammer,-6.16,163.0,Logan,2025-11-17 13:59:00,13,Monday,False,True,2025-11-17 13:30:00,False
-2025-11-19,14:22:00,debit,thomas hammer,-7.26,155.74,Logan,2025-11-19 14:22:00,14,Wednesday,False,True,2025-11-19 14:00:00,False
-2025-11-19,17:04:00,debit,ud bulldog bulldog cpos,-9.3,146.44,Logan,2025-11-19 17:04:00,17,Wednesday,False,False,2025-11-19 17:00:00,False
-2025-11-20,15:56:00,debit,bbone safeway bdb,-33.0,113.44,Logan,2025-11-20 15:56:00,15,Thursday,False,False,2025-11-20 15:30:00,False
-2025-12-01,14:12:00,debit,thomas hammer,-7.26,106.18,Logan,2025-12-01 14:12:00,14,Monday,False,True,2025-12-01 14:00:00,False
-2025-12-02,09:19:00,debit,arctos coffee,-13.62,92.56,Logan,2025-12-02 09:19:00,9,Tuesday,False,True,2025-12-02 09:00:00,False
-2025-12-03,13:59:00,debit,thomas hammer,-7.26,85.3,Logan,2025-12-03 13:59:00,13,Wednesday,False,True,2025-12-03 13:30:00,False
-2025-12-03,16:58:00,debit,ud bulldog bulldog cpos,-9.3,76.0,Logan,2025-12-03 16:58:00,16,Wednesday,False,False,2025-12-03 16:30:00,False
-2025-12-04,12:30:00,debit,ud qudoba hc qdoba,-12.75,63.25,Logan,2025-12-04 12:30:00,12,Thursday,False,False,2025-12-04 12:30:00,False
-2025-12-04,21:53:00,debit,bbone froyoearth froyo,-6.61,56.64,Logan,2025-12-04 21:53:00,21,Thursday,False,False,2025-12-04 21:30:00,False
-2025-12-05,20:01:00,debit,bbone otori sushi otori,-26.18,30.46,Logan,2025-12-05 20:01:00,20,Friday,False,False,2025-12-05 20:00:00,False
-2025-12-06,14:23:00,debit,arctos coffee,-14.08,16.38,Logan,2025-12-06 14:23:00,14,Saturday,True,True,2025-12-06 14:00:00,False
-2025-12-10,10:58:00,debit,arctos coffee,-13.54,2.84,Logan,2025-12-10 10:58:00,10,Wednesday,False,True,2025-12-10 10:30:00,False
-2026-01-06,13:53:00,credit,card office mpp tia,-900.0,902.84,Logan,2026-01-06 13:53:00,13,Tuesday,False,False,2026-01-06 13:30:00,True
-2026-01-12,10:30:00,debit,arctos coffee,-15.62,887.22,Logan,2026-01-12 10:30:00,10,Monday,False,True,2026-01-12 10:30:00,False
-2026-01-12,16:56:00,debit,bbone urm cash &,-21.25,865.97,Logan,2026-01-12 16:56:00,16,Monday,False,False,2026-01-12 16:30:00,False
-2026-01-14,10:57:00,debit,thomas hammer,-7.58,858.39,Logan,2026-01-14 10:57:00,10,Wednesday,False,True,2026-01-14 10:30:00,True
-2026-01-16,11:14:00,debit,thomas hammer,-7.04,851.35,Logan,2026-01-16 11:14:00,11,Friday,False,True,2026-01-16 11:00:00,True
-2026-01-20,13:50:00,debit,thomas hammer,-6.82,844.53,Logan,2026-01-20 13:50:00,13,Tuesday,False,True,2026-01-20 13:30:00,False
-2026-01-22,09:26:00,debit,arctos coffee,-13.08,831.45,Logan,2026-01-22 09:26:00,9,Thursday,False,True,2026-01-22 09:00:00,False
-2026-01-23,10:59:00,debit,thomas hammer,-7.64,823.81,Logan,2026-01-23 10:59:00,10,Friday,False,True,2026-01-23 10:30:00,False
-2026-01-23,19:49:00,debit,bbone otori sushi otori,-16.37,807.44,Logan,2026-01-23 19:49:00,19,Friday,False,False,2026-01-23 19:30:00,False
-2026-01-23,20:51:00,debit,bbone froyoearth froyo,-5.82,801.62,Logan,2026-01-23 20:51:00,20,Friday,False,False,2026-01-23 20:30:00,False
-2026-01-24,13:41:00,debit,bbone clarks fork bdb,-22.23,779.39,Logan,2026-01-24 13:41:00,13,Saturday,True,False,2026-01-24 13:30:00,False
-2026-01-24,15:41:00,debit,bbone urm cash &,-23.53,755.86,Logan,2026-01-24 15:41:00,15,Saturday,True,False,2026-01-24 15:30:00,False
-2026-01-24,16:02:00,debit,bbone safeway bdb,-14.97,740.89,Logan,2026-01-24 16:02:00,16,Saturday,True,False,2026-01-24 16:00:00,False
-2026-01-25,12:49:00,debit,arctos coffee,-12.54,728.35,Logan,2026-01-25 12:49:00,12,Sunday,True,True,2026-01-25 12:30:00,False
-2026-01-26,21:02:00,debit,bbone froyoearth froyo,-5.1,723.25,Logan,2026-01-26 21:02:00,21,Monday,False,False,2026-01-26 21:00:00,False
-2026-01-27,15:27:00,debit,thomas hammer,-7.26,715.99,Logan,2026-01-27 15:27:00,15,Tuesday,False,True,2026-01-27 15:00:00,False
-2026-01-28,11:17:00,debit,thomas hammer,-7.26,708.73,Logan,2026-01-28 11:17:00,11,Wednesday,False,True,2026-01-28 11:00:00,True
-2026-01-29,13:52:00,debit,thomas hammer,-7.26,701.47,Logan,2026-01-29 13:52:00,13,Thursday,False,True,2026-01-29 13:30:00,False
-2026-01-30,12:10:00,debit,bbone pita pit pita pit,-13.47,688.0,Logan,2026-01-30 12:10:00,12,Friday,False,False,2026-01-30 12:00:00,True
-2026-01-31,10:38:00,debit,arctos coffee,-11.44,676.56,Logan,2026-01-31 10:38:00,10,Saturday,True,True,2026-01-31 10:30:00,False
-2026-01-31,20:03:00,debit,ud mccarthey,-7.0,669.56,Logan,2026-01-31 20:03:00,20,Saturday,True,False,2026-01-31 20:00:00,False
-2026-02-02,12:51:00,debit,ud qudoba hc qdoba,-13.35,656.21,Logan,2026-02-02 12:51:00,12,Monday,False,False,2026-02-02 12:30:00,False
-2026-02-02,14:23:00,debit,thomas hammer,-7.26,648.95,Logan,2026-02-02 14:23:00,14,Monday,False,True,2026-02-02 14:00:00,False
-2026-02-02,20:58:00,debit,bbone safeway bdb,-16.2,632.75,Logan,2026-02-02 20:58:00,20,Monday,False,False,2026-02-02 20:30:00,False
-2026-02-03,15:31:00,debit,thomas hammer,-6.27,626.48,Logan,2026-02-03 15:31:00,15,Tuesday,False,True,2026-02-03 15:30:00,False
-2026-02-04,12:52:00,debit,ud qudoba hc qdoba,-13.35,613.13,Logan,2026-02-04 12:52:00,12,Wednesday,False,False,2026-02-04 12:30:00,False
-2026-02-05,10:55:00,debit,arctos coffee,-13.08,600.05,Logan,2026-02-05 10:55:00,10,Thursday,False,True,2026-02-05 10:30:00,True
-2026-02-07,21:12:00,debit,bbone domino's mission,-10.35,589.7,Logan,2026-02-07 21:12:00,21,Saturday,True,False,2026-02-07 21:00:00,False
-2026-02-10,19:33:00,debit,ud mccarthey,-7.0,582.7,Logan,2026-02-10 19:33:00,19,Tuesday,False,False,2026-02-10 19:30:00,False
-2026-02-11,14:15:00,debit,thomas hammer,-6.27,576.43,Logan,2026-02-11 14:15:00,14,Wednesday,False,True,2026-02-11 14:00:00,False
-2026-02-11,19:27:00,debit,ud iggys market @ iggys,-8.7,567.73,Logan,2026-02-11 19:27:00,19,Wednesday,False,False,2026-02-11 19:00:00,False
-2026-02-12,10:01:00,debit,arctos coffee,-13.08,554.65,Logan,2026-02-12 10:01:00,10,Thursday,False,True,2026-02-12 10:00:00,False
-2026-02-13,11:20:00,debit,starbucks,-4.95,549.7,Logan,2026-02-13 11:20:00,11,Friday,False,True,2026-02-13 11:00:00,False
-2026-02-16,19:09:00,debit,bbone dinardi's pizza,-23.11,526.59,Logan,2026-02-16 19:09:00,19,Monday,False,False,2026-02-16 19:00:00,False
-2026-02-17,15:32:00,debit,starbucks,-4.95,521.64,Logan,2026-02-17 15:32:00,15,Tuesday,False,True,2026-02-17 15:30:00,False
-2026-02-17,21:08:00,debit,ud iggys market @ iggys,-2.9,518.74,Logan,2026-02-17 21:08:00,21,Tuesday,False,False,2026-02-17 21:00:00,False
-2026-02-18,11:22:00,debit,starbucks,-4.95,513.79,Logan,2026-02-18 11:22:00,11,Wednesday,False,True,2026-02-18 11:00:00,False
-2026-02-18,21:01:00,debit,ud iggys market @ iggys,-2.9,510.89,Logan,2026-02-18 21:01:00,21,Wednesday,False,False,2026-02-18 21:00:00,False
-2026-02-19,09:51:00,debit,arctos coffee,-12.54,498.35,Logan,2026-02-19 09:51:00,9,Thursday,False,True,2026-02-19 09:30:00,True
-2026-02-20,13:12:00,debit,bbone uoni bubble tea,-9.7,488.65,Logan,2026-02-20 13:12:00,13,Friday,False,False,2026-02-20 13:00:00,False
-2026-02-20,22:02:00,debit,bbone froyoearth froyo,-6.3,482.35,Logan,2026-02-20 22:02:00,22,Friday,False,False,2026-02-20 22:00:00,False
-2026-02-20,23:00:00,debit,bbone domino's mission,-14.39,467.96,Logan,2026-02-20 23:00:00,23,Friday,False,False,2026-02-20 23:00:00,False
-2026-02-21,12:56:00,debit,arctos coffee,-6.54,461.42,Logan,2026-02-21 12:56:00,12,Saturday,True,True,2026-02-21 12:30:00,True
-2026-02-22,14:56:00,debit,arctos coffee,-12.54,448.88,Logan,2026-02-22 14:56:00,14,Sunday,True,True,2026-02-22 14:30:00,True
-2026-02-24,15:37:00,debit,starbucks,-5.25,443.63,Logan,2026-02-24 15:37:00,15,Tuesday,False,True,2026-02-24 15:30:00,False
-2026-02-24,18:40:00,debit,bbone otori sushi otori,-16.37,427.26,Logan,2026-02-24 18:40:00,18,Tuesday,False,False,2026-02-24 18:30:00,False
-2026-02-24,19:37:00,debit,bbone uoni bubble tea,-8.5,418.76,Logan,2026-02-24 19:37:00,19,Tuesday,False,False,2026-02-24 19:30:00,False
-2026-02-25,13:19:00,debit,starbucks,-5.25,413.51,Logan,2026-02-25 13:19:00,13,Wednesday,False,True,2026-02-25 13:00:00,False
-2026-02-26,11:00:00,debit,arctos coffee,-7.08,406.43,Logan,2026-02-26 11:00:00,11,Thursday,False,True,2026-02-26 11:00:00,True
-2026-02-26,11:25:00,debit,arctos coffee,-6.0,400.43,Logan,2026-02-26 11:25:00,11,Thursday,False,True,2026-02-26 11:00:00,True
-2026-02-26,15:34:00,debit,starbucks,-5.25,395.18,Logan,2026-02-26 15:34:00,15,Thursday,False,True,2026-02-26 15:30:00,False
-2026-02-26,19:47:00,debit,bbone domino's mission,-10.35,384.83,Logan,2026-02-26 19:47:00,19,Thursday,False,False,2026-02-26 19:30:00,False
-2026-02-27,13:21:00,debit,starbucks,-4.95,379.88,Logan,2026-02-27 13:21:00,13,Friday,False,True,2026-02-27 13:00:00,False
-2026-02-28,14:30:00,debit,arctos coffee,-6.54,373.34,Logan,2026-02-28 14:30:00,14,Saturday,True,True,2026-02-28 14:30:00,False
-2026-03-01,13:16:00,debit,bbone clarks fork bdb,-13.29,360.05,Logan,2026-03-01 13:16:00,13,Sunday,True,False,2026-03-01 13:00:00,False
-2026-03-01,20:17:00,debit,bbone qdoba mexican,-14.55,345.5,Logan,2026-03-01 20:17:00,20,Sunday,True,False,2026-03-01 20:00:00,False
-2026-03-02,17:37:00,debit,bbone urm cash &,-21.56,323.94,Logan,2026-03-02 17:37:00,17,Monday,False,False,2026-03-02 17:30:00,False
-2026-03-02,18:01:00,debit,bbone safeway bdb,-27.91,296.03,Logan,2026-03-02 18:01:00,18,Monday,False,False,2026-03-02 18:00:00,False
-2026-03-03,18:56:00,debit,ud bulldog bulldog cpos,-12.4,283.63,Logan,2026-03-03 18:56:00,18,Tuesday,False,False,2026-03-03 18:30:00,False
-2026-03-05,09:51:00,debit,arctos coffee,-6.54,277.09,Logan,2026-03-05 09:51:00,9,Thursday,False,True,2026-03-05 09:30:00,True
-2026-03-06,12:26:00,debit,arctos coffee,-13.08,264.01,Logan,2026-03-06 12:26:00,12,Friday,False,True,2026-03-06 12:00:00,True
-2026-03-15,13:27:00,debit,starbucks,-5.25,258.76,Logan,2026-03-15 13:27:00,13,Sunday,True,True,2026-03-15 13:00:00,False
-2026-03-17,15:37:00,debit,starbucks,-5.25,253.51,Logan,2026-03-17 15:37:00,15,Tuesday,False,True,2026-03-17 15:30:00,False
-2026-03-18,18:57:00,debit,bbone otori sushi otori,-20.18,233.33,Logan,2026-03-18 18:57:00,18,Wednesday,False,False,2026-03-18 18:30:00,False
-2026-03-18,20:25:00,debit,bbone uoni bubble tea,-9.05,224.28,Logan,2026-03-18 20:25:00,20,Wednesday,False,False,2026-03-18 20:00:00,False
-2026-03-19,09:55:00,debit,arctos coffee,-12.54,211.74,Logan,2026-03-19 09:55:00,9,Thursday,False,True,2026-03-19 09:30:00,True
-2026-03-20,13:25:00,debit,starbucks,-5.25,206.49,Logan,2026-03-20 13:25:00,13,Friday,False,True,2026-03-20 13:00:00,False
-2026-03-20,21:09:00,debit,bbone mod pizza,-18.42,188.07,Logan,2026-03-20 21:09:00,21,Friday,False,False,2026-03-20 21:00:00,False
-2026-03-21,11:33:00,debit,starbucks,-9.2,178.87,Logan,2026-03-21 11:33:00,11,Saturday,True,True,2026-03-21 11:30:00,False
-2025-08-28,19:00:00,debit,bbone qdoba mexican eats qdoba mexican eats,-12.81,762.81,Edith,2025-08-28 19:00:00,19,Thursday,False,False,2025-08-28 19:00:00,False
-2025-08-30,12:52:00,debit,bbone pita pit pita pit,-17.6,780.41,Edith,2025-08-30 12:52:00,12,Saturday,True,False,2025-08-30 12:30:00,False
-2025-09-07,13:45:00,debit,bbone pita pit pita pit,-14.6,795.01,Edith,2025-09-07 13:45:00,13,Sunday,True,False,2025-09-07 13:30:00,False
-2025-09-08,13:26:00,debit,bbone uoni bubble tea bdb uoni bubble tea,-7.68,802.69,Edith,2025-09-08 13:26:00,13,Monday,False,False,2025-09-08 13:00:00,False
-2025-09-10,17:09:00,debit,ud iggys market @ iggys,-7.18,809.87,Edith,2025-09-10 17:09:00,17,Wednesday,False,False,2025-09-10 17:00:00,False
-2025-09-12,01:24:00,debit,bbone domino's domino's 2,-5.44,815.31,Edith,2025-09-12 01:24:00,1,Friday,False,False,2025-09-12 01:00:00,False
-2025-09-13,00:30:00,debit,bbone domino's domino's 2,-18.85,834.16,Edith,2025-09-13 00:30:00,0,Saturday,True,False,2025-09-13 00:30:00,False
-2025-09-13,16:11:00,debit,ud iggys market @ iggys 2,-3.69,837.85,Edith,2025-09-13 16:11:00,16,Saturday,True,False,2025-09-13 16:00:00,False
-2025-09-18,23:49:00,debit,ud sodexo vending api sodexo vending api 2,-6.0,843.85,Edith,2025-09-18 23:49:00,23,Thursday,False,False,2025-09-18 23:30:00,False
-2025-09-19,17:49:00,debit,ud sodexo vending api sodexo vending api 2,-4.0,847.85,Edith,2025-09-19 17:49:00,17,Friday,False,False,2025-09-19 17:30:00,False
-2025-09-20,15:02:00,debit,bbone qdoba mexican eats qdoba mexican eats,-12.26,860.11,Edith,2025-09-20 15:02:00,15,Saturday,True,False,2025-09-20 15:00:00,False
-2025-09-21,16:10:00,debit,ud iggys market @ iggys 2,-6.58,866.69,Edith,2025-09-21 16:10:00,16,Sunday,True,False,2025-09-21 16:00:00,False
-2025-09-22,15:12:00,debit,ud sodexo vending api sodexo vending api 2,-6.0,872.69,Edith,2025-09-22 15:12:00,15,Monday,False,False,2025-09-22 15:00:00,False
-2025-09-23,11:59:00,debit,ud iggys market @ iggys 2,-5.99,878.68,Edith,2025-09-23 11:59:00,11,Tuesday,False,False,2025-09-23 11:30:00,False
-2025-09-25,14:03:00,debit,ud cog cog residence dining 3,-14.1,892.78,Edith,2025-09-25 14:03:00,14,Thursday,False,False,2025-09-25 14:00:00,False
-2025-09-25,18:34:00,debit,bbone uoni bubble tea bdb uoni bubble tea,-9.48,902.26,Edith,2025-09-25 18:34:00,18,Thursday,False,False,2025-09-25 18:30:00,False
-2025-09-26,13:06:00,debit,ud iggys market @ iggys 2,-3.99,906.25,Edith,2025-09-26 13:06:00,13,Friday,False,False,2025-09-26 13:00:00,False
-2025-09-26,18:49:00,debit,bbone sonic sonic,-3.27,909.52,Edith,2025-09-26 18:49:00,18,Friday,False,False,2025-09-26 18:30:00,False
-2025-09-29,12:27:00,debit,ud qdoba hc qdoba,-14.4,923.92,Edith,2025-09-29 12:27:00,12,Monday,False,False,2025-09-29 12:00:00,False
-2025-10-01,18:05:00,debit,ud bulldog bulldog cpos 2,-15.38,939.3,Edith,2025-10-01 18:05:00,18,Wednesday,False,False,2025-10-01 18:00:00,False
-2025-10-09,14:04:00,debit,ud qdoba hc qdoba,-5.65,944.95,Edith,2025-10-09 14:04:00,14,Thursday,False,False,2025-10-09 14:00:00,False
-2025-10-12,13:38:00,debit,bbone frugals bdb frugals,-13.01,957.96,Edith,2025-10-12 13:38:00,13,Sunday,True,False,2025-10-12 13:30:00,False
-2025-10-15,15:34:00,debit,ud qdoba hc qdoba,-3.95,961.91,Edith,2025-10-15 15:34:00,15,Wednesday,False,False,2025-10-15 15:30:00,False
-2025-10-19,12:45:00,debit,ud mccarthey athletic center mac concessions,-12.0,973.91,Edith,2025-10-19 12:45:00,12,Sunday,True,False,2025-10-19 12:30:00,False
-2025-10-19,16:41:00,debit,bbone uoni bubble tea bdb uoni bubble tea,-9.48,983.39,Edith,2025-10-19 16:41:00,16,Sunday,True,False,2025-10-19 16:30:00,False
-2025-10-19,17:53:00,debit,bbone caruso's caruso's,-10.36,993.75,Edith,2025-10-19 17:53:00,17,Sunday,True,False,2025-10-19 17:30:00,False
-2025-10-20,20:25:00,debit,bbone mcdonald's mcdonald's walk-up,-27.4,1021.15,Edith,2025-10-20 20:25:00,20,Monday,False,False,2025-10-20 20:00:00,False
-2025-10-27,12:22:00,debit,ud qdoba hc qdoba,-11.75,1032.9,Edith,2025-10-27 12:22:00,12,Monday,False,False,2025-10-27 12:00:00,False
-2025-10-29,15:45:00,debit,ud qdoba hc qdoba,-11.75,1044.65,Edith,2025-10-29 15:45:00,15,Wednesday,False,False,2025-10-29 15:30:00,False
-2025-10-30,12:13:00,debit,ud sodexo vending api sodexo vending api 2,-2.25,1046.9,Edith,2025-10-30 12:13:00,12,Thursday,False,False,2025-10-30 12:00:00,False
-2025-10-30,14:28:00,debit,ud qdoba hc qdoba,-11.75,1058.65,Edith,2025-10-30 14:28:00,14,Thursday,False,False,2025-10-30 14:00:00,False
-2025-11-04,12:53:00,debit,thomas hammer,-18.27,1076.92,Edith,2025-11-04 12:53:00,12,Tuesday,False,True,2025-11-04 12:30:00,False
-2025-11-06,22:31:00,debit,bbone sonic sonic,-13.4,1090.32,Edith,2025-11-06 22:31:00,22,Thursday,False,False,2025-11-06 22:30:00,False
-2025-11-07,17:55:00,debit,ud qdoba hc qdoba,-11.75,1102.07,Edith,2025-11-07 17:55:00,17,Friday,False,False,2025-11-07 17:30:00,False
-2025-11-08,16:19:00,debit,ud iggys market @ iggys 2,-6.0,1108.07,Edith,2025-11-08 16:19:00,16,Saturday,True,False,2025-11-08 16:00:00,False
-2025-11-10,11:06:00,debit,thomas hammer,-11.4,1119.47,Edith,2025-11-10 11:06:00,11,Monday,False,True,2025-11-10 11:00:00,False
-2025-11-10,15:34:00,debit,ud qdoba hc qdoba,-11.75,1131.22,Edith,2025-11-10 15:34:00,15,Monday,False,False,2025-11-10 15:30:00,False
-2025-11-12,15:30:00,debit,thomas hammer,-7.09,1138.31,Edith,2025-11-12 15:30:00,15,Wednesday,False,True,2025-11-12 15:30:00,False
-2025-11-17,13:15:00,debit,ud iggys market @ iggys 2,-4.2,1142.51,Edith,2025-11-17 13:15:00,13,Monday,False,False,2025-11-17 13:00:00,False
-2025-11-17,15:37:00,debit,ud qdoba hc qdoba,-11.75,1154.26,Edith,2025-11-17 15:37:00,15,Monday,False,False,2025-11-17 15:30:00,False
-2025-11-21,11:05:00,debit,thomas hammer,-7.36,1161.62,Edith,2025-11-21 11:05:00,11,Friday,False,True,2025-11-21 11:00:00,False
-2025-11-21,23:58:00,debit,bbone mcdonald's mcdonald's walk-up,-8.47,1170.09,Edith,2025-11-21 23:58:00,23,Friday,False,False,2025-11-21 23:30:00,False
-2025-11-23,19:23:00,debit,bbone uoni bubble tea bdb uoni bubble tea,-8.06,1178.15,Edith,2025-11-23 19:23:00,19,Sunday,True,False,2025-11-23 19:00:00,False
-2025-11-24,11:05:00,debit,thomas hammer,-7.36,1185.51,Edith,2025-11-24 11:05:00,11,Monday,False,True,2025-11-24 11:00:00,False
-2025-11-25,11:48:00,debit,thomas hammer,-9.95,1195.46,Edith,2025-11-25 11:48:00,11,Tuesday,False,True,2025-11-25 11:30:00,False
-2025-12-01,21:26:00,debit,ud iggys market @ iggys 2,-2.0,1197.46,Edith,2025-12-01 21:26:00,21,Monday,False,False,2025-12-01 21:00:00,False
-2025-12-04,14:00:00,debit,ud qdoba hc qdoba,-11.75,1209.21,Edith,2025-12-04 14:00:00,14,Thursday,False,False,2025-12-04 14:00:00,False
-2025-12-04,22:08:00,debit,bbone froyoearth froyo earth - hamilton,-5.5,1214.71,Edith,2025-12-04 22:08:00,22,Thursday,False,False,2025-12-04 22:00:00,False
-2025-12-05,10:33:00,debit,thomas hammer,-9.16,1223.87,Edith,2025-12-05 10:33:00,10,Friday,False,True,2025-12-05 10:30:00,False
-2025-12-06,14:57:00,debit,arctos coffee,-6.54,1230.41,Edith,2025-12-06 14:57:00,14,Saturday,True,True,2025-12-06 14:30:00,False
-2025-12-10,13:39:00,debit,ud qdoba hc qdoba,-11.75,1242.16,Edith,2025-12-10 13:39:00,13,Wednesday,False,False,2025-12-10 13:30:00,False
-2025-12-11,18:26:00,debit,bbone otori sushi otori sushi,-19.64,1261.8,Edith,2025-12-11 18:26:00,18,Thursday,False,False,2025-12-11 18:00:00,False
-2025-12-11,19:50:00,debit,bbone froyoearth froyo earth - hamilton,-7.0,1268.8,Edith,2025-12-11 19:50:00,19,Thursday,False,False,2025-12-11 19:30:00,False
-2026-01-06,13:54:00,credit,card office mpp tia,750.0,2018.8,Edith,2026-01-06 13:54:00,13,Tuesday,False,False,2026-01-06 13:30:00,True
-2026-01-12,11:17:00,debit,arctos coffee,-14.11,2032.91,Edith,2026-01-12 11:17:00,11,Monday,False,True,2026-01-12 11:00:00,False
-2026-01-14,10:58:00,debit,thomas hammer,-7.04,2039.95,Edith,2026-01-14 10:58:00,10,Wednesday,False,True,2026-01-14 10:30:00,True
-2026-01-16,11:17:00,debit,thomas hammer,-7.04,2046.99,Edith,2026-01-16 11:17:00,11,Friday,False,True,2026-01-16 11:00:00,True
-2026-01-21,17:28:00,debit,ud mccarthey athletic center mac concessions,-11.5,2058.49,Edith,2026-01-21 17:28:00,17,Wednesday,False,False,2026-01-21 17:00:00,False
-2026-01-22,15:04:00,debit,thomas hammer,-14.4,2072.89,Edith,2026-01-22 15:04:00,15,Thursday,False,True,2026-01-22 15:00:00,False
-2026-01-23,11:01:00,debit,thomas hammer,-6.6,2079.49,Edith,2026-01-23 11:01:00,11,Friday,False,True,2026-01-23 11:00:00,False
-2026-01-24,16:30:00,debit,ud mccarthey athletic center mac concessions,-5.0,2084.49,Edith,2026-01-24 16:30:00,16,Saturday,True,False,2026-01-24 16:30:00,False
-2026-01-25,13:24:00,debit,arctos coffee,-6.54,2091.03,Edith,2026-01-25 13:24:00,13,Sunday,True,True,2026-01-25 13:00:00,False
-2026-01-25,13:36:00,debit,arctos coffee,-6.0,2097.03,Edith,2026-01-25 13:36:00,13,Sunday,True,True,2026-01-25 13:30:00,False
-2026-01-26,11:58:00,debit,ud qdoba hc qdoba,-12.35,2109.38,Edith,2026-01-26 11:58:00,11,Monday,False,False,2026-01-26 11:30:00,False
-2026-01-28,11:19:00,debit,thomas hammer,-2.13,2111.51,Edith,2026-01-28 11:19:00,11,Wednesday,False,True,2026-01-28 11:00:00,True
-2026-01-28,16:25:00,debit,ud qdoba hc qdoba,-5.95,2117.46,Edith,2026-01-28 16:25:00,16,Wednesday,False,False,2026-01-28 16:00:00,False
-2026-01-29,11:47:00,debit,ud qdoba hc qdoba,-12.65,2130.11,Edith,2026-01-29 11:47:00,11,Thursday,False,False,2026-01-29 11:30:00,False
-2026-01-30,12:19:00,debit,bbone pita pit pita pit,-14.6,2144.71,Edith,2026-01-30 12:19:00,12,Friday,False,False,2026-01-30 12:00:00,True
-2026-01-31,00:59:00,debit,bbone domino's domino's mission,-5.44,2150.15,Edith,2026-01-31 00:59:00,0,Saturday,True,False,2026-01-31 00:30:00,False
-2026-02-02,09:11:00,debit,ud sodexo vending api sodexo vending api 2,-2.75,2152.9,Edith,2026-02-02 09:11:00,9,Monday,False,False,2026-02-02 09:00:00,False
-2026-02-02,12:32:00,debit,ud qdoba hc qdoba,-12.35,2165.25,Edith,2026-02-02 12:32:00,12,Monday,False,False,2026-02-02 12:30:00,False
-2026-02-02,16:06:00,debit,ud sodexo vending api sodexo vending api 2,-2.25,2167.5,Edith,2026-02-02 16:06:00,16,Monday,False,False,2026-02-02 16:00:00,False
-2026-02-03,10:24:00,debit,ud sodexo vending api sodexo vending api 2,-2.75,2170.25,Edith,2026-02-03 10:24:00,10,Tuesday,False,False,2026-02-03 10:00:00,True
-2026-02-03,10:24:00,debit,ud sodexo vending api sodexo vending api 2,-4.5,2174.75,Edith,2026-02-03 10:24:00,10,Tuesday,False,False,2026-02-03 10:00:00,True
-2026-02-04,12:54:00,debit,ud qdoba hc qdoba,-12.35,2187.1,Edith,2026-02-04 12:54:00,12,Wednesday,False,False,2026-02-04 12:30:00,False
-2026-02-04,16:35:00,debit,ud sodexo vending api sodexo vending api 2,-2.75,2189.85,Edith,2026-02-04 16:35:00,16,Wednesday,False,False,2026-02-04 16:30:00,False
-2026-02-04,22:22:00,debit,ud sodexo vending api sodexo vending api 2,-3.25,2193.1,Edith,2026-02-04 22:22:00,22,Wednesday,False,False,2026-02-04 22:00:00,False
-2026-02-05,10:54:00,debit,arctos coffee,-11.99,2205.09,Edith,2026-02-05 10:54:00,10,Thursday,False,True,2026-02-05 10:30:00,True
-2026-02-05,13:43:00,debit,arctos coffee,-6.0,2211.09,Edith,2026-02-05 13:43:00,13,Thursday,False,True,2026-02-05 13:30:00,False
-2026-02-06,09:02:00,debit,ud sodexo vending api sodexo vending api 2,-3.5,2214.59,Edith,2026-02-06 09:02:00,9,Friday,False,False,2026-02-06 09:00:00,False
-2026-02-06,19:43:00,debit,bbone otori sushi otori sushi,-36.0,2250.59,Edith,2026-02-06 19:43:00,19,Friday,False,False,2026-02-06 19:30:00,False
-2026-02-06,20:55:00,debit,bbone froyoearth froyo earth - hamilton,-6.78,2257.37,Edith,2026-02-06 20:55:00,20,Friday,False,False,2026-02-06 20:30:00,False
-2026-02-07,14:00:00,debit,arctos coffee,-12.54,2269.91,Edith,2026-02-07 14:00:00,14,Saturday,True,True,2026-02-07 14:00:00,False
-2026-02-08,19:21:00,debit,ud sodexo vending api sodexo vending api 2,-2.75,2272.66,Edith,2026-02-08 19:21:00,19,Sunday,True,False,2026-02-08 19:00:00,False
-2026-02-08,21:12:00,debit,bbone froyoearth froyo earth - hamilton,-5.62,2278.28,Edith,2026-02-08 21:12:00,21,Sunday,True,False,2026-02-08 21:00:00,False
-2026-02-10,09:28:00,debit,ud iggys market @ iggys 2,-5.8,2284.08,Edith,2026-02-10 09:28:00,9,Tuesday,False,False,2026-02-10 09:00:00,False
-2026-02-10,15:27:00,debit,ud qdoba hc qdoba,-11.65,2295.73,Edith,2026-02-10 15:27:00,15,Tuesday,False,False,2026-02-10 15:00:00,False
-2026-02-10,22:28:00,debit,ud iggys market @ iggys kiosk 2,-3.0,2298.73,Edith,2026-02-10 22:28:00,22,Tuesday,False,False,2026-02-10 22:00:00,False
-2026-02-14,13:44:00,debit,bbone pita pit pita pit,-14.6,2313.33,Edith,2026-02-14 13:44:00,13,Saturday,True,False,2026-02-14 13:30:00,False
-2026-02-14,14:40:00,debit,arctos coffee,-6.54,2319.87,Edith,2026-02-14 14:40:00,14,Saturday,True,True,2026-02-14 14:30:00,False
-2026-02-15,21:35:00,debit,bbone houston tx hot chicken bdb houston tx hot chicken,-14.27,2334.14,Edith,2026-02-15 21:35:00,21,Sunday,True,False,2026-02-15 21:30:00,False
-2026-02-16,12:43:00,debit,arctos coffee,-13.62,2347.76,Edith,2026-02-16 12:43:00,12,Monday,False,True,2026-02-16 12:30:00,False
-2026-02-16,16:44:00,debit,arctos coffee,-7.63,2355.39,Edith,2026-02-16 16:44:00,16,Monday,False,True,2026-02-16 16:30:00,False
-2026-02-17,21:07:00,debit,_ ud iggys market @ iggys 2,-4.9,2360.29,Edith,2026-02-17 21:07:00,21,Tuesday,False,False,2026-02-17 21:00:00,False
-2026-02-18,08:54:00,debit,ud sodexo vending api sodexo vending api 2,-4.5,2364.79,Edith,2026-02-18 08:54:00,8,Wednesday,False,False,2026-02-18 08:30:00,False
-2026-02-18,09:08:00,debit,ud sodexo vending api sodexo vending api 2,-2.75,2367.54,Edith,2026-02-18 09:08:00,9,Wednesday,False,False,2026-02-18 09:00:00,False
-2026-02-18,21:01:00,debit,ud iggys market @ iggys 2,-2.6,2370.14,Edith,2026-02-18 21:01:00,21,Wednesday,False,False,2026-02-18 21:00:00,False
-2026-02-19,09:52:00,debit,arctos coffee,-14.17,2384.31,Edith,2026-02-19 09:52:00,9,Thursday,False,True,2026-02-19 09:30:00,True
-2026-02-19,21:49:00,debit,ud sodexo vending api sodexo vending api 2,-4.0,2388.31,Edith,2026-02-19 21:49:00,21,Thursday,False,False,2026-02-19 21:30:00,False
-2026-02-20,13:12:00,debit,bbone uoni bubble tea bdb uoni bubble tea,-8.99,2397.3,Edith,2026-02-20 13:12:00,13,Friday,False,False,2026-02-20 13:00:00,False
-2026-02-20,22:02:00,debit,bbone froyoearth froyo earth - hamilton,-5.02,2402.32,Edith,2026-02-20 22:02:00,22,Friday,False,False,2026-02-20 22:00:00,False
-2026-02-21,12:53:00,debit,arctos coffee,-16.72,2419.04,Edith,2026-02-21 12:53:00,12,Saturday,True,True,2026-02-21 12:30:00,True
-2026-02-22,14:58:00,debit,arctos coffee,-14.72,2433.76,Edith,2026-02-22 14:58:00,14,Sunday,True,True,2026-02-22 14:30:00,True
-2026-02-23,16:33:00,debit,ud sodexo vending api sodexo vending api 2,-2.75,2436.51,Edith,2026-02-23 16:33:00,16,Monday,False,False,2026-02-23 16:30:00,False
-2026-02-24,18:39:00,debit,bbone otori sushi otori sushi,-16.37,2452.88,Edith,2026-02-24 18:39:00,18,Tuesday,False,False,2026-02-24 18:30:00,False
-2026-02-24,19:40:00,debit,bbone uoni bubble tea bdb uoni bubble tea,-10.3,2463.18,Edith,2026-02-24 19:40:00,19,Tuesday,False,False,2026-02-24 19:30:00,False
-2026-02-25,14:23:00,debit,ud qdoba hc qdoba,-12.35,2475.53,Edith,2026-02-25 14:23:00,14,Wednesday,False,False,2026-02-25 14:00:00,False
-2026-02-26,19:50:00,debit,bbone domino's domino's mission,-19.63,2495.16,Edith,2026-02-26 19:50:00,19,Thursday,False,False,2026-02-26 19:30:00,False
-2026-02-27,13:09:00,debit,ud iggys market @ iggys 2,-2.6,2497.76,Edith,2026-02-27 13:09:00,13,Friday,False,False,2026-02-27 13:00:00,False
-2026-03-02,12:49:00,debit,ud qdoba hc qdoba,-12.35,2510.11,Edith,2026-03-02 12:49:00,12,Monday,False,False,2026-03-02 12:30:00,False
-2026-03-02,14:22:00,debit,ud iggys market @ iggys 2,-4.2,2514.31,Edith,2026-03-02 14:22:00,14,Monday,False,False,2026-03-02 14:00:00,False
-2026-03-03,18:56:00,debit,ud bulldog bulldog cpos 2,-11.3,2525.61,Edith,2026-03-03 18:56:00,18,Tuesday,False,False,2026-03-03 18:30:00,False
-2026-03-05,09:53:00,debit,arctos coffee,-8.18,2533.79,Edith,2026-03-05 09:53:00,9,Thursday,False,True,2026-03-05 09:30:00,True
-2026-03-06,12:28:00,debit,arctos coffee,-14.72,2548.51,Edith,2026-03-06 12:28:00,12,Friday,False,True,2026-03-06 12:00:00,True
-2026-03-14,18:16:00,debit,bbone otori sushi otori sushi,-17.46,2565.97,Edith,2026-03-14 18:16:00,18,Saturday,True,False,2026-03-14 18:00:00,False
-2026-03-15,12:27:00,debit,arctos coffee,-13.62,2579.59,Edith,2026-03-15 12:27:00,12,Sunday,True,True,2026-03-15 12:00:00,False
-2026-03-15,17:04:00,debit,arctos coffee,-6.54,2586.13,Edith,2026-03-15 17:04:00,17,Sunday,True,True,2026-03-15 17:00:00,False
-2026-03-17,12:06:00,debit,ud qdoba hc qdoba,-12.35,2598.48,Edith,2026-03-17 12:06:00,12,Tuesday,False,False,2026-03-17 12:00:00,False
-2026-03-18,18:57:00,debit,bbone otori sushi otori sushi,-16.37,2614.85,Edith,2026-03-18 18:57:00,18,Wednesday,False,False,2026-03-18 18:30:00,False
-2026-03-19,09:55:00,debit,arctos coffee,-8.18,2623.03,Edith,2026-03-19 09:55:00,9,Thursday,False,True,2026-03-19 09:30:00,True
-2026-03-19,09:57:00,debit,arctos coffee,-4.9,2627.93,Edith,2026-03-19 09:57:00,9,Thursday,False,True,2026-03-19 09:30:00,True
-2026-03-20,21:12:00,debit,bbone mod pizza mod pizza,-14.39,2642.32,Edith,2026-03-20 21:12:00,21,Friday,False,False,2026-03-20 21:00:00,False
-2026-03-22,14:52:00,debit,arctos coffee,-14.17,2656.49,Edith,2026-03-22 14:52:00,14,Sunday,True,True,2026-03-22 14:30:00,False
-2026-03-23,10:03:00,debit,ud sodexo vending api sodexo vending api 2,-3.5,2659.99,Edith,2026-03-23 10:03:00,10,Monday,False,False,2026-03-23 10:00:00,False
-2026-03-23,15:21:00,debit,ud sodexo vending api sodexo vending api 2,-2.75,2662.74,Edith,2026-03-23 15:21:00,15,Monday,False,False,2026-03-23 15:00:00,False
-2026-03-23,15:41:00,debit,ud qdoba hc qdoba,-12.35,2675.09,Edith,2026-03-23 15:41:00,15,Monday,False,False,2026-03-23 15:30:00,False
-2026-03-23,16:24:00,debit,ud iggys market @ iggys 2,-4.2,2679.29,Edith,2026-03-23 16:24:00,16,Monday,False,False,2026-03-23 16:00:00,False
-2026-03-24,13:50:00,debit,ud sodexo vending api sodexo vending api 2,-4.5,2683.79,Edith,2026-03-24 13:50:00,13,Tuesday,False,False,2026-03-24 13:30:00,False
-2026-03-25,19:49:00,debit,bbone otori sushi otori sushi,-16.37,2700.16,Edith,2026-03-25 19:49:00,19,Wednesday,False,False,2026-03-25 19:30:00,False
-2026-03-26,10:05:00,debit,arctos coffee,-16.35,2716.51,Edith,2026-03-26 10:05:00,10,Thursday,False,True,2026-03-26 10:00:00,False
-2026-03-28,13:42:00,debit,arctos coffee,-14.99,2731.5,Edith,2026-03-28 13:42:00,13,Saturday,True,True,2026-03-28 13:30:00,False
-2026-03-28,14:46:00,debit,arctos coffee,-6.0,2737.5,Edith,2026-03-28 14:46:00,14,Saturday,True,True,2026-03-28 14:30:00,False
-2026-03-29,13:58:00,debit,arctos coffee,-14.99,2752.49,Edith,2026-03-29 13:58:00,13,Sunday,True,True,2026-03-29 13:30:00,False
-2026-03-29,17:07:00,debit,arctos coffee,-12.54,2765.03,Edith,2026-03-29 17:07:00,17,Sunday,True,True,2026-03-29 17:00:00,False
-2026-03-30,14:26:00,debit,ud qdoba hc qdoba,-12.35,2777.38,Edith,2026-03-30 14:26:00,14,Monday,False,False,2026-03-30 14:00:00,False
-2026-03-30,20:54:00,debit,ud iggys market @ iggys 2,-4.0,2781.38,Edith,2026-03-30 20:54:00,20,Monday,False,False,2026-03-30 20:30:00,False
-2026-04-02,15:24:00,debit,ud iggys market @ iggys 2,-6.2,2787.58,Edith,2026-04-02 15:24:00,15,Thursday,False,False,2026-04-02 15:00:00,False
-2026-04-03,16:38:00,debit,follett tia follett tia,-48.03,2835.61,Edith,2026-04-03 16:38:00,16,Friday,False,False,2026-04-03 16:30:00,False
-2026-04-05,15:44:00,debit,arctos coffee,-14.99,2850.6,Edith,2026-04-05 15:44:00,15,Sunday,True,True,2026-04-05 15:30:00,False
-2026-04-05,16:34:00,debit,arctos coffee,-1.0,2851.6,Edith,2026-04-05 16:34:00,16,Sunday,True,True,2026-04-05 16:30:00,False
-2026-04-07,16:52:00,debit,ud qdoba hc qdoba,-6.55,2858.15,Edith,2026-04-07 16:52:00,16,Tuesday,False,False,2026-04-07 16:30:00,False
-2026-04-08,17:12:00,debit,ud iggys market @ iggys 2,-5.7,2863.85,Edith,2026-04-08 17:12:00,17,Wednesday,False,False,2026-04-08 17:00:00,False
-2026-04-09,10:51:00,debit,arctos coffee,-14.17,2878.02,Edith,2026-04-09 10:51:00,10,Thursday,False,True,2026-04-09 10:30:00,False
-2026-04-09,17:00:00,debit,ud iggys market @ iggys 2,-7.7,2885.72,Edith,2026-04-09 17:00:00,17,Thursday,False,False,2026-04-09 17:00:00,False
-2026-04-10,12:42:00,debit,ud qdoba hc qdoba,-15.1,2900.82,Edith,2026-04-10 12:42:00,12,Friday,False,False,2026-04-10 12:30:00,False
-2026-04-11,13:30:00,debit,arctos coffee,-7.63,2908.45,Edith,2026-04-11 13:30:00,13,Saturday,True,True,2026-04-11 13:30:00,False
-2026-04-11,15:44:00,debit,arctos coffee,-6.81,2915.26,Edith,2026-04-11 15:44:00,15,Saturday,True,True,2026-04-11 15:30:00,False
-2026-04-12,13:22:00,debit,arctos coffee,-14.44,2929.7,Edith,2026-04-12 13:22:00,13,Sunday,True,True,2026-04-12 13:00:00,False
-2026-04-12,20:46:00,debit,ud sodexo vending api sodexo vending api 2,-2.75,2932.45,Edith,2026-04-12 20:46:00,20,Sunday,True,False,2026-04-12 20:30:00,False
-2026-04-13,17:05:00,debit,ud iggys market @ iggys 2,-7.6,2940.05,Edith,2026-04-13 17:05:00,17,Monday,False,False,2026-04-13 17:00:00,False
+date,time,transaction_type,location,amount_usd,person,DateTime,hour,day_of_week,is_weekend,is_coffee,time_rounded,together
+2025-09-05,17:10:00,debit,ud bulldog bulldog cpos,-12.38,Logan,2025-09-05 17:10:00,17,Friday,False,False,2025-09-05 17:00:00,False
+2025-09-05,20:14:00,debit,bbone froyoearth froyo,-5.58,Logan,2025-09-05 20:14:00,20,Friday,False,False,2025-09-05 20:00:00,False
+2025-09-06,17:30:00,debit,bbone safeway bdb,-22.14,Logan,2025-09-06 17:30:00,17,Saturday,True,False,2025-09-06 17:30:00,False
+2025-09-10,19:48:00,debit,bbone jimmy john's,-15.25,Logan,2025-09-10 19:48:00,19,Wednesday,False,False,2025-09-10 19:30:00,False
+2025-09-14,12:59:00,debit,starbucks,-11.6,Logan,2025-09-14 12:59:00,12,Sunday,True,True,2025-09-14 12:30:00,False
+2025-09-17,16:59:00,debit,ud bulldog bulldog cpos,-5.49,Logan,2025-09-17 16:59:00,16,Wednesday,False,False,2025-09-17 16:30:00,False
+2025-09-19,10:18:00,debit,arctos coffee,-17.4,Logan,2025-09-19 10:18:00,10,Friday,False,True,2025-09-19 10:00:00,False
+2025-09-19,19:46:00,debit,bbone sonic sonic,-13.13,Logan,2025-09-19 19:46:00,19,Friday,False,False,2025-09-19 19:30:00,False
+2025-09-21,14:42:00,debit,bbone urm cash &,-45.88,Logan,2025-09-21 14:42:00,14,Sunday,True,False,2025-09-21 14:30:00,False
+2025-09-22,14:09:00,debit,thomas hammer,-8.18,Logan,2025-09-22 14:09:00,14,Monday,False,True,2025-09-22 14:00:00,False
+2025-09-24,09:26:00,debit,arctos coffee,-8.08,Logan,2025-09-24 09:26:00,9,Wednesday,False,True,2025-09-24 09:00:00,False
+2025-09-24,10:13:00,debit,arctos coffee,-6.27,Logan,2025-09-24 10:13:00,10,Wednesday,False,True,2025-09-24 10:00:00,False
+2025-09-30,09:27:00,debit,thomas hammer,-8.18,Logan,2025-09-30 09:27:00,9,Tuesday,False,True,2025-09-30 09:00:00,False
+2025-09-30,17:14:00,debit,bbone safeway bdb,-53.6,Logan,2025-09-30 17:14:00,17,Tuesday,False,False,2025-09-30 17:00:00,False
+2025-10-01,17:28:00,debit,ud bulldog bulldog cpos,-9.39,Logan,2025-10-01 17:28:00,17,Wednesday,False,False,2025-10-01 17:00:00,False
+2025-10-06,14:27:00,debit,thomas hammer,-7.36,Logan,2025-10-06 14:27:00,14,Monday,False,True,2025-10-06 14:00:00,False
+2025-10-08,17:11:00,debit,ud bulldog bulldog cpos,-6.99,Logan,2025-10-08 17:11:00,17,Wednesday,False,False,2025-10-08 17:00:00,False
+2025-10-10,19:10:00,debit,bbone sonic sonic,-14.87,Logan,2025-10-10 19:10:00,19,Friday,False,False,2025-10-10 19:00:00,False
+2025-10-10,20:12:00,debit,transact payments,-100.0,Logan,2025-10-10 20:12:00,20,Friday,False,False,2025-10-10 20:00:00,False
+2025-10-13,09:27:00,debit,arctos coffee,-16.35,Logan,2025-10-13 09:27:00,9,Monday,False,True,2025-10-13 09:00:00,False
+2025-10-15,13:58:00,debit,thomas hammer,-8.18,Logan,2025-10-15 13:58:00,13,Wednesday,False,True,2025-10-15 13:30:00,False
+2025-10-15,17:25:00,debit,ud bulldog bulldog cpos,-4.0,Logan,2025-10-15 17:25:00,17,Wednesday,False,False,2025-10-15 17:00:00,False
+2025-10-21,09:27:00,debit,arctos coffee,-13.62,Logan,2025-10-21 09:27:00,9,Tuesday,False,True,2025-10-21 09:00:00,False
+2025-10-22,19:48:00,debit,bbone froyoearth froyo,-6.13,Logan,2025-10-22 19:48:00,19,Wednesday,False,False,2025-10-22 19:30:00,False
+2025-10-25,13:13:00,debit,arctos coffee,-7.08,Logan,2025-10-25 13:13:00,13,Saturday,True,True,2025-10-25 13:00:00,False
+2025-10-25,16:50:00,debit,bbone caruso's caruso's,-18.64,Logan,2025-10-25 16:50:00,16,Saturday,True,False,2025-10-25 16:30:00,False
+2025-10-26,16:49:00,debit,bbone safeway bdb,-12.59,Logan,2025-10-26 16:49:00,16,Sunday,True,False,2025-10-26 16:30:00,False
+2025-10-29,09:14:00,debit,arctos coffee,-40.15,Logan,2025-10-29 09:14:00,9,Wednesday,False,True,2025-10-29 09:00:00,False
+2025-10-29,17:04:00,debit,ud bulldog bulldog cpos,-12.3,Logan,2025-10-29 17:04:00,17,Wednesday,False,False,2025-10-29 17:00:00,False
+2025-10-30,17:08:00,debit,bbone urm cash &,-15.15,Logan,2025-10-30 17:08:00,17,Thursday,False,False,2025-10-30 17:00:00,False
+2025-11-01,13:23:00,debit,arctos coffee,-13.08,Logan,2025-11-01 13:23:00,13,Saturday,True,True,2025-11-01 13:00:00,False
+2025-11-03,14:22:00,debit,thomas hammer,-8.67,Logan,2025-11-03 14:22:00,14,Monday,False,True,2025-11-03 14:00:00,False
+2025-11-04,09:19:00,debit,thomas hammer,-8.18,Logan,2025-11-04 09:19:00,9,Tuesday,False,True,2025-11-04 09:00:00,False
+2025-11-07,14:13:00,debit,thomas hammer,-5.73,Logan,2025-11-07 14:13:00,14,Friday,False,True,2025-11-07 14:00:00,False
+2025-11-07,19:47:00,debit,bbone qdoba mexican,-1.39,Logan,2025-11-07 19:47:00,19,Friday,False,False,2025-11-07 19:30:00,False
+2025-11-09,13:30:00,debit,arctos coffee,-22.62,Logan,2025-11-09 13:30:00,13,Sunday,True,True,2025-11-09 13:30:00,False
+2025-11-11,18:34:00,debit,bbone urm cash &,-48.09,Logan,2025-11-11 18:34:00,18,Tuesday,False,False,2025-11-11 18:30:00,False
+2025-11-12,14:18:00,debit,thomas hammer,-6.71,Logan,2025-11-12 14:18:00,14,Wednesday,False,True,2025-11-12 14:00:00,False
+2025-11-14,10:54:00,debit,arctos coffee,-14.62,Logan,2025-11-14 10:54:00,10,Friday,False,True,2025-11-14 10:30:00,False
+2025-11-14,20:00:00,debit,bbone jimmy john's,-16.33,Logan,2025-11-14 20:00:00,20,Friday,False,False,2025-11-14 20:00:00,False
+2025-11-15,13:07:00,debit,arctos coffee,-28.7,Logan,2025-11-15 13:07:00,13,Saturday,True,True,2025-11-15 13:00:00,False
+2025-11-17,13:59:00,debit,thomas hammer,-6.16,Logan,2025-11-17 13:59:00,13,Monday,False,True,2025-11-17 13:30:00,False
+2025-11-19,14:22:00,debit,thomas hammer,-7.26,Logan,2025-11-19 14:22:00,14,Wednesday,False,True,2025-11-19 14:00:00,False
+2025-11-19,17:04:00,debit,ud bulldog bulldog cpos,-9.3,Logan,2025-11-19 17:04:00,17,Wednesday,False,False,2025-11-19 17:00:00,False
+2025-11-20,15:56:00,debit,bbone safeway bdb,-33.0,Logan,2025-11-20 15:56:00,15,Thursday,False,False,2025-11-20 15:30:00,False
+2025-12-01,14:12:00,debit,thomas hammer,-7.26,Logan,2025-12-01 14:12:00,14,Monday,False,True,2025-12-01 14:00:00,False
+2025-12-02,09:19:00,debit,arctos coffee,-13.62,Logan,2025-12-02 09:19:00,9,Tuesday,False,True,2025-12-02 09:00:00,False
+2025-12-03,13:59:00,debit,thomas hammer,-7.26,Logan,2025-12-03 13:59:00,13,Wednesday,False,True,2025-12-03 13:30:00,False
+2025-12-03,16:58:00,debit,ud bulldog bulldog cpos,-9.3,Logan,2025-12-03 16:58:00,16,Wednesday,False,False,2025-12-03 16:30:00,False
+2025-12-04,12:30:00,debit,ud qudoba hc qdoba,-12.75,Logan,2025-12-04 12:30:00,12,Thursday,False,False,2025-12-04 12:30:00,False
+2025-12-04,21:53:00,debit,bbone froyoearth froyo,-6.61,Logan,2025-12-04 21:53:00,21,Thursday,False,False,2025-12-04 21:30:00,False
+2025-12-05,20:01:00,debit,bbone otori sushi otori,-26.18,Logan,2025-12-05 20:01:00,20,Friday,False,False,2025-12-05 20:00:00,False
+2025-12-06,14:23:00,debit,arctos coffee,-14.08,Logan,2025-12-06 14:23:00,14,Saturday,True,True,2025-12-06 14:00:00,False
+2025-12-10,10:58:00,debit,arctos coffee,-13.54,Logan,2025-12-10 10:58:00,10,Wednesday,False,True,2025-12-10 10:30:00,False
+2026-01-06,13:53:00,credit,card office mpp tia,-900.0,Logan,2026-01-06 13:53:00,13,Tuesday,False,False,2026-01-06 13:30:00,True
+2026-01-12,10:30:00,debit,arctos coffee,-15.62,Logan,2026-01-12 10:30:00,10,Monday,False,True,2026-01-12 10:30:00,False
+2026-01-12,16:56:00,debit,bbone urm cash &,-21.25,Logan,2026-01-12 16:56:00,16,Monday,False,False,2026-01-12 16:30:00,False
+2026-01-14,10:57:00,debit,thomas hammer,-7.58,Logan,2026-01-14 10:57:00,10,Wednesday,False,True,2026-01-14 10:30:00,True
+2026-01-16,11:14:00,debit,thomas hammer,-7.04,Logan,2026-01-16 11:14:00,11,Friday,False,True,2026-01-16 11:00:00,True
+2026-01-20,13:50:00,debit,thomas hammer,-6.82,Logan,2026-01-20 13:50:00,13,Tuesday,False,True,2026-01-20 13:30:00,False
+2026-01-22,09:26:00,debit,arctos coffee,-13.08,Logan,2026-01-22 09:26:00,9,Thursday,False,True,2026-01-22 09:00:00,False
+2026-01-23,10:59:00,debit,thomas hammer,-7.64,Logan,2026-01-23 10:59:00,10,Friday,False,True,2026-01-23 10:30:00,False
+2026-01-23,19:49:00,debit,bbone otori sushi otori,-16.37,Logan,2026-01-23 19:49:00,19,Friday,False,False,2026-01-23 19:30:00,False
+2026-01-23,20:51:00,debit,bbone froyoearth froyo,-5.82,Logan,2026-01-23 20:51:00,20,Friday,False,False,2026-01-23 20:30:00,False
+2026-01-24,13:41:00,debit,bbone clarks fork bdb,-22.23,Logan,2026-01-24 13:41:00,13,Saturday,True,False,2026-01-24 13:30:00,False
+2026-01-24,15:41:00,debit,bbone urm cash &,-23.53,Logan,2026-01-24 15:41:00,15,Saturday,True,False,2026-01-24 15:30:00,False
+2026-01-24,16:02:00,debit,bbone safeway bdb,-14.97,Logan,2026-01-24 16:02:00,16,Saturday,True,False,2026-01-24 16:00:00,False
+2026-01-25,12:49:00,debit,arctos coffee,-12.54,Logan,2026-01-25 12:49:00,12,Sunday,True,True,2026-01-25 12:30:00,False
+2026-01-26,21:02:00,debit,bbone froyoearth froyo,-5.1,Logan,2026-01-26 21:02:00,21,Monday,False,False,2026-01-26 21:00:00,False
+2026-01-27,15:27:00,debit,thomas hammer,-7.26,Logan,2026-01-27 15:27:00,15,Tuesday,False,True,2026-01-27 15:00:00,False
+2026-01-28,11:17:00,debit,thomas hammer,-7.26,Logan,2026-01-28 11:17:00,11,Wednesday,False,True,2026-01-28 11:00:00,True
+2026-01-29,13:52:00,debit,thomas hammer,-7.26,Logan,2026-01-29 13:52:00,13,Thursday,False,True,2026-01-29 13:30:00,False
+2026-01-30,12:10:00,debit,bbone pita pit pita pit,-13.47,Logan,2026-01-30 12:10:00,12,Friday,False,False,2026-01-30 12:00:00,True
+2026-01-31,10:38:00,debit,arctos coffee,-11.44,Logan,2026-01-31 10:38:00,10,Saturday,True,True,2026-01-31 10:30:00,False
+2026-01-31,20:03:00,debit,ud mccarthey,-7.0,Logan,2026-01-31 20:03:00,20,Saturday,True,False,2026-01-31 20:00:00,False
+2026-02-02,12:51:00,debit,ud qudoba hc qdoba,-13.35,Logan,2026-02-02 12:51:00,12,Monday,False,False,2026-02-02 12:30:00,False
+2026-02-02,14:23:00,debit,thomas hammer,-7.26,Logan,2026-02-02 14:23:00,14,Monday,False,True,2026-02-02 14:00:00,False
+2026-02-02,20:58:00,debit,bbone safeway bdb,-16.2,Logan,2026-02-02 20:58:00,20,Monday,False,False,2026-02-02 20:30:00,False
+2026-02-03,15:31:00,debit,thomas hammer,-6.27,Logan,2026-02-03 15:31:00,15,Tuesday,False,True,2026-02-03 15:30:00,False
+2026-02-04,12:52:00,debit,ud qudoba hc qdoba,-13.35,Logan,2026-02-04 12:52:00,12,Wednesday,False,False,2026-02-04 12:30:00,False
+2026-02-05,10:55:00,debit,arctos coffee,-13.08,Logan,2026-02-05 10:55:00,10,Thursday,False,True,2026-02-05 10:30:00,True
+2026-02-07,21:12:00,debit,bbone domino's mission,-10.35,Logan,2026-02-07 21:12:00,21,Saturday,True,False,2026-02-07 21:00:00,False
+2026-02-10,19:33:00,debit,ud mccarthey,-7.0,Logan,2026-02-10 19:33:00,19,Tuesday,False,False,2026-02-10 19:30:00,False
+2026-02-11,14:15:00,debit,thomas hammer,-6.27,Logan,2026-02-11 14:15:00,14,Wednesday,False,True,2026-02-11 14:00:00,False
+2026-02-11,19:27:00,debit,ud iggys market @ iggys,-8.7,Logan,2026-02-11 19:27:00,19,Wednesday,False,False,2026-02-11 19:00:00,False
+2026-02-12,10:01:00,debit,arctos coffee,-13.08,Logan,2026-02-12 10:01:00,10,Thursday,False,True,2026-02-12 10:00:00,False
+2026-02-13,11:20:00,debit,starbucks,-4.95,Logan,2026-02-13 11:20:00,11,Friday,False,True,2026-02-13 11:00:00,False
+2026-02-16,19:09:00,debit,bbone dinardi's pizza,-23.11,Logan,2026-02-16 19:09:00,19,Monday,False,False,2026-02-16 19:00:00,False
+2026-02-17,15:32:00,debit,starbucks,-4.95,Logan,2026-02-17 15:32:00,15,Tuesday,False,True,2026-02-17 15:30:00,False
+2026-02-17,21:08:00,debit,ud iggys market @ iggys,-2.9,Logan,2026-02-17 21:08:00,21,Tuesday,False,False,2026-02-17 21:00:00,False
+2026-02-18,11:22:00,debit,starbucks,-4.95,Logan,2026-02-18 11:22:00,11,Wednesday,False,True,2026-02-18 11:00:00,False
+2026-02-18,21:01:00,debit,ud iggys market @ iggys,-2.9,Logan,2026-02-18 21:01:00,21,Wednesday,False,False,2026-02-18 21:00:00,False
+2026-02-19,09:51:00,debit,arctos coffee,-12.54,Logan,2026-02-19 09:51:00,9,Thursday,False,True,2026-02-19 09:30:00,True
+2026-02-20,13:12:00,debit,bbone uoni bubble tea,-9.7,Logan,2026-02-20 13:12:00,13,Friday,False,False,2026-02-20 13:00:00,False
+2026-02-20,22:02:00,debit,bbone froyoearth froyo,-6.3,Logan,2026-02-20 22:02:00,22,Friday,False,False,2026-02-20 22:00:00,False
+2026-02-20,23:00:00,debit,bbone domino's mission,-14.39,Logan,2026-02-20 23:00:00,23,Friday,False,False,2026-02-20 23:00:00,False
+2026-02-21,12:56:00,debit,arctos coffee,-6.54,Logan,2026-02-21 12:56:00,12,Saturday,True,True,2026-02-21 12:30:00,True
+2026-02-22,14:56:00,debit,arctos coffee,-12.54,Logan,2026-02-22 14:56:00,14,Sunday,True,True,2026-02-22 14:30:00,True
+2026-02-24,15:37:00,debit,starbucks,-5.25,Logan,2026-02-24 15:37:00,15,Tuesday,False,True,2026-02-24 15:30:00,False
+2026-02-24,18:40:00,debit,bbone otori sushi otori,-16.37,Logan,2026-02-24 18:40:00,18,Tuesday,False,False,2026-02-24 18:30:00,False
+2026-02-24,19:37:00,debit,bbone uoni bubble tea,-8.5,Logan,2026-02-24 19:37:00,19,Tuesday,False,False,2026-02-24 19:30:00,False
+2026-02-25,13:19:00,debit,starbucks,-5.25,Logan,2026-02-25 13:19:00,13,Wednesday,False,True,2026-02-25 13:00:00,False
+2026-02-26,11:00:00,debit,arctos coffee,-7.08,Logan,2026-02-26 11:00:00,11,Thursday,False,True,2026-02-26 11:00:00,True
+2026-02-26,11:25:00,debit,arctos coffee,-6.0,Logan,2026-02-26 11:25:00,11,Thursday,False,True,2026-02-26 11:00:00,True
+2026-02-26,15:34:00,debit,starbucks,-5.25,Logan,2026-02-26 15:34:00,15,Thursday,False,True,2026-02-26 15:30:00,False
+2026-02-26,19:47:00,debit,bbone domino's mission,-10.35,Logan,2026-02-26 19:47:00,19,Thursday,False,False,2026-02-26 19:30:00,False
+2026-02-27,13:21:00,debit,starbucks,-4.95,Logan,2026-02-27 13:21:00,13,Friday,False,True,2026-02-27 13:00:00,False
+2026-02-28,14:30:00,debit,arctos coffee,-6.54,Logan,2026-02-28 14:30:00,14,Saturday,True,True,2026-02-28 14:30:00,False
+2026-03-01,13:16:00,debit,bbone clarks fork bdb,-13.29,Logan,2026-03-01 13:16:00,13,Sunday,True,False,2026-03-01 13:00:00,False
+2026-03-01,20:17:00,debit,bbone qdoba mexican,-14.55,Logan,2026-03-01 20:17:00,20,Sunday,True,False,2026-03-01 20:00:00,False
+2026-03-02,17:37:00,debit,bbone urm cash &,-21.56,Logan,2026-03-02 17:37:00,17,Monday,False,False,2026-03-02 17:30:00,False
+2026-03-02,18:01:00,debit,bbone safeway bdb,-27.91,Logan,2026-03-02 18:01:00,18,Monday,False,False,2026-03-02 18:00:00,False
+2026-03-03,18:56:00,debit,ud bulldog bulldog cpos,-12.4,Logan,2026-03-03 18:56:00,18,Tuesday,False,False,2026-03-03 18:30:00,False
+2026-03-05,09:51:00,debit,arctos coffee,-6.54,Logan,2026-03-05 09:51:00,9,Thursday,False,True,2026-03-05 09:30:00,True
+2026-03-06,12:26:00,debit,arctos coffee,-13.08,Logan,2026-03-06 12:26:00,12,Friday,False,True,2026-03-06 12:00:00,True
+2026-03-15,13:27:00,debit,starbucks,-5.25,Logan,2026-03-15 13:27:00,13,Sunday,True,True,2026-03-15 13:00:00,False
+2026-03-17,15:37:00,debit,starbucks,-5.25,Logan,2026-03-17 15:37:00,15,Tuesday,False,True,2026-03-17 15:30:00,False
+2026-03-18,18:57:00,debit,bbone otori sushi otori,-20.18,Logan,2026-03-18 18:57:00,18,Wednesday,False,False,2026-03-18 18:30:00,False
+2026-03-18,20:25:00,debit,bbone uoni bubble tea,-9.05,Logan,2026-03-18 20:25:00,20,Wednesday,False,False,2026-03-18 20:00:00,False
+2026-03-19,09:55:00,debit,arctos coffee,-12.54,Logan,2026-03-19 09:55:00,9,Thursday,False,True,2026-03-19 09:30:00,True
+2026-03-20,13:25:00,debit,starbucks,-5.25,Logan,2026-03-20 13:25:00,13,Friday,False,True,2026-03-20 13:00:00,False
+2026-03-20,21:09:00,debit,bbone mod pizza,-18.42,Logan,2026-03-20 21:09:00,21,Friday,False,False,2026-03-20 21:00:00,False
+2026-03-21,11:33:00,debit,starbucks,-9.2,Logan,2026-03-21 11:33:00,11,Saturday,True,True,2026-03-21 11:30:00,False
+2025-08-28,19:00:00,debit,bbone qdoba mexican eats qdoba mexican eats,-12.81,Edith,2025-08-28 19:00:00,19,Thursday,False,False,2025-08-28 19:00:00,False
+2025-08-30,12:52:00,debit,bbone pita pit pita pit,-17.6,Edith,2025-08-30 12:52:00,12,Saturday,True,False,2025-08-30 12:30:00,False
+2025-09-07,13:45:00,debit,bbone pita pit pita pit,-14.6,Edith,2025-09-07 13:45:00,13,Sunday,True,False,2025-09-07 13:30:00,False
+2025-09-08,13:26:00,debit,bbone uoni bubble tea bdb uoni bubble tea,-7.68,Edith,2025-09-08 13:26:00,13,Monday,False,False,2025-09-08 13:00:00,False
+2025-09-10,17:09:00,debit,ud iggys market @ iggys,-7.18,Edith,2025-09-10 17:09:00,17,Wednesday,False,False,2025-09-10 17:00:00,False
+2025-09-12,01:24:00,debit,bbone domino's domino's 2,-5.44,Edith,2025-09-12 01:24:00,1,Friday,False,False,2025-09-12 01:00:00,False
+2025-09-13,00:30:00,debit,bbone domino's domino's 2,-18.85,Edith,2025-09-13 00:30:00,0,Saturday,True,False,2025-09-13 00:30:00,False
+2025-09-13,16:11:00,debit,ud iggys market @ iggys 2,-3.69,Edith,2025-09-13 16:11:00,16,Saturday,True,False,2025-09-13 16:00:00,False
+2025-09-18,23:49:00,debit,ud sodexo vending api sodexo vending api 2,-6.0,Edith,2025-09-18 23:49:00,23,Thursday,False,False,2025-09-18 23:30:00,False
+2025-09-19,17:49:00,debit,ud sodexo vending api sodexo vending api 2,-4.0,Edith,2025-09-19 17:49:00,17,Friday,False,False,2025-09-19 17:30:00,False
+2025-09-20,15:02:00,debit,bbone qdoba mexican eats qdoba mexican eats,-12.26,Edith,2025-09-20 15:02:00,15,Saturday,True,False,2025-09-20 15:00:00,False
+2025-09-21,16:10:00,debit,ud iggys market @ iggys 2,-6.58,Edith,2025-09-21 16:10:00,16,Sunday,True,False,2025-09-21 16:00:00,False
+2025-09-22,15:12:00,debit,ud sodexo vending api sodexo vending api 2,-6.0,Edith,2025-09-22 15:12:00,15,Monday,False,False,2025-09-22 15:00:00,False
+2025-09-23,11:59:00,debit,ud iggys market @ iggys 2,-5.99,Edith,2025-09-23 11:59:00,11,Tuesday,False,False,2025-09-23 11:30:00,False
+2025-09-25,14:03:00,debit,ud cog cog residence dining 3,-14.1,Edith,2025-09-25 14:03:00,14,Thursday,False,False,2025-09-25 14:00:00,False
+2025-09-25,18:34:00,debit,bbone uoni bubble tea bdb uoni bubble tea,-9.48,Edith,2025-09-25 18:34:00,18,Thursday,False,False,2025-09-25 18:30:00,False
+2025-09-26,13:06:00,debit,ud iggys market @ iggys 2,-3.99,Edith,2025-09-26 13:06:00,13,Friday,False,False,2025-09-26 13:00:00,False
+2025-09-26,18:49:00,debit,bbone sonic sonic,-3.27,Edith,2025-09-26 18:49:00,18,Friday,False,False,2025-09-26 18:30:00,False
+2025-09-29,12:27:00,debit,ud qdoba hc qdoba,-14.4,Edith,2025-09-29 12:27:00,12,Monday,False,False,2025-09-29 12:00:00,False
+2025-10-01,18:05:00,debit,ud bulldog bulldog cpos 2,-15.38,Edith,2025-10-01 18:05:00,18,Wednesday,False,False,2025-10-01 18:00:00,False
+2025-10-09,14:04:00,debit,ud qdoba hc qdoba,-5.65,Edith,2025-10-09 14:04:00,14,Thursday,False,False,2025-10-09 14:00:00,False
+2025-10-12,13:38:00,debit,bbone frugals bdb frugals,-13.01,Edith,2025-10-12 13:38:00,13,Sunday,True,False,2025-10-12 13:30:00,False
+2025-10-15,15:34:00,debit,ud qdoba hc qdoba,-3.95,Edith,2025-10-15 15:34:00,15,Wednesday,False,False,2025-10-15 15:30:00,False
+2025-10-19,12:45:00,debit,ud mccarthey athletic center mac concessions,-12.0,Edith,2025-10-19 12:45:00,12,Sunday,True,False,2025-10-19 12:30:00,False
+2025-10-19,16:41:00,debit,bbone uoni bubble tea bdb uoni bubble tea,-9.48,Edith,2025-10-19 16:41:00,16,Sunday,True,False,2025-10-19 16:30:00,False
+2025-10-19,17:53:00,debit,bbone caruso's caruso's,-10.36,Edith,2025-10-19 17:53:00,17,Sunday,True,False,2025-10-19 17:30:00,False
+2025-10-20,20:25:00,debit,bbone mcdonald's mcdonald's walk-up,-27.4,Edith,2025-10-20 20:25:00,20,Monday,False,False,2025-10-20 20:00:00,False
+2025-10-27,12:22:00,debit,ud qdoba hc qdoba,-11.75,Edith,2025-10-27 12:22:00,12,Monday,False,False,2025-10-27 12:00:00,False
+2025-10-29,15:45:00,debit,ud qdoba hc qdoba,-11.75,Edith,2025-10-29 15:45:00,15,Wednesday,False,False,2025-10-29 15:30:00,False
+2025-10-30,12:13:00,debit,ud sodexo vending api sodexo vending api 2,-2.25,Edith,2025-10-30 12:13:00,12,Thursday,False,False,2025-10-30 12:00:00,False
+2025-10-30,14:28:00,debit,ud qdoba hc qdoba,-11.75,Edith,2025-10-30 14:28:00,14,Thursday,False,False,2025-10-30 14:00:00,False
+2025-11-04,12:53:00,debit,thomas hammer,-18.27,Edith,2025-11-04 12:53:00,12,Tuesday,False,True,2025-11-04 12:30:00,False
+2025-11-06,22:31:00,debit,bbone sonic sonic,-13.4,Edith,2025-11-06 22:31:00,22,Thursday,False,False,2025-11-06 22:30:00,False
+2025-11-07,17:55:00,debit,ud qdoba hc qdoba,-11.75,Edith,2025-11-07 17:55:00,17,Friday,False,False,2025-11-07 17:30:00,False
+2025-11-08,16:19:00,debit,ud iggys market @ iggys 2,-6.0,Edith,2025-11-08 16:19:00,16,Saturday,True,False,2025-11-08 16:00:00,False
+2025-11-10,11:06:00,debit,thomas hammer,-11.4,Edith,2025-11-10 11:06:00,11,Monday,False,True,2025-11-10 11:00:00,False
+2025-11-10,15:34:00,debit,ud qdoba hc qdoba,-11.75,Edith,2025-11-10 15:34:00,15,Monday,False,False,2025-11-10 15:30:00,False
+2025-11-12,15:30:00,debit,thomas hammer,-7.09,Edith,2025-11-12 15:30:00,15,Wednesday,False,True,2025-11-12 15:30:00,False
+2025-11-17,13:15:00,debit,ud iggys market @ iggys 2,-4.2,Edith,2025-11-17 13:15:00,13,Monday,False,False,2025-11-17 13:00:00,False
+2025-11-17,15:37:00,debit,ud qdoba hc qdoba,-11.75,Edith,2025-11-17 15:37:00,15,Monday,False,False,2025-11-17 15:30:00,False
+2025-11-21,11:05:00,debit,thomas hammer,-7.36,Edith,2025-11-21 11:05:00,11,Friday,False,True,2025-11-21 11:00:00,False
+2025-11-21,23:58:00,debit,bbone mcdonald's mcdonald's walk-up,-8.47,Edith,2025-11-21 23:58:00,23,Friday,False,False,2025-11-21 23:30:00,False
+2025-11-23,19:23:00,debit,bbone uoni bubble tea bdb uoni bubble tea,-8.06,Edith,2025-11-23 19:23:00,19,Sunday,True,False,2025-11-23 19:00:00,False
+2025-11-24,11:05:00,debit,thomas hammer,-7.36,Edith,2025-11-24 11:05:00,11,Monday,False,True,2025-11-24 11:00:00,False
+2025-11-25,11:48:00,debit,thomas hammer,-9.95,Edith,2025-11-25 11:48:00,11,Tuesday,False,True,2025-11-25 11:30:00,False
+2025-12-01,21:26:00,debit,ud iggys market @ iggys 2,-2.0,Edith,2025-12-01 21:26:00,21,Monday,False,False,2025-12-01 21:00:00,False
+2025-12-04,14:00:00,debit,ud qdoba hc qdoba,-11.75,Edith,2025-12-04 14:00:00,14,Thursday,False,False,2025-12-04 14:00:00,False
+2025-12-04,22:08:00,debit,bbone froyoearth froyo earth - hamilton,-5.5,Edith,2025-12-04 22:08:00,22,Thursday,False,False,2025-12-04 22:00:00,False
+2025-12-05,10:33:00,debit,thomas hammer,-9.16,Edith,2025-12-05 10:33:00,10,Friday,False,True,2025-12-05 10:30:00,False
+2025-12-06,14:57:00,debit,arctos coffee,-6.54,Edith,2025-12-06 14:57:00,14,Saturday,True,True,2025-12-06 14:30:00,False
+2025-12-10,13:39:00,debit,ud qdoba hc qdoba,-11.75,Edith,2025-12-10 13:39:00,13,Wednesday,False,False,2025-12-10 13:30:00,False
+2025-12-11,18:26:00,debit,bbone otori sushi otori sushi,-19.64,Edith,2025-12-11 18:26:00,18,Thursday,False,False,2025-12-11 18:00:00,False
+2025-12-11,19:50:00,debit,bbone froyoearth froyo earth - hamilton,-7.0,Edith,2025-12-11 19:50:00,19,Thursday,False,False,2025-12-11 19:30:00,False
+2026-01-06,13:54:00,credit,card office mpp tia,750.0,Edith,2026-01-06 13:54:00,13,Tuesday,False,False,2026-01-06 13:30:00,True
+2026-01-12,11:17:00,debit,arctos coffee,-14.11,Edith,2026-01-12 11:17:00,11,Monday,False,True,2026-01-12 11:00:00,False
+2026-01-14,10:58:00,debit,thomas hammer,-7.04,Edith,2026-01-14 10:58:00,10,Wednesday,False,True,2026-01-14 10:30:00,True
+2026-01-16,11:17:00,debit,thomas hammer,-7.04,Edith,2026-01-16 11:17:00,11,Friday,False,True,2026-01-16 11:00:00,True
+2026-01-21,17:28:00,debit,ud mccarthey athletic center mac concessions,-11.5,Edith,2026-01-21 17:28:00,17,Wednesday,False,False,2026-01-21 17:00:00,False
+2026-01-22,15:04:00,debit,thomas hammer,-14.4,Edith,2026-01-22 15:04:00,15,Thursday,False,True,2026-01-22 15:00:00,False
+2026-01-23,11:01:00,debit,thomas hammer,-6.6,Edith,2026-01-23 11:01:00,11,Friday,False,True,2026-01-23 11:00:00,False
+2026-01-24,16:30:00,debit,ud mccarthey athletic center mac concessions,-5.0,Edith,2026-01-24 16:30:00,16,Saturday,True,False,2026-01-24 16:30:00,False
+2026-01-25,13:24:00,debit,arctos coffee,-6.54,Edith,2026-01-25 13:24:00,13,Sunday,True,True,2026-01-25 13:00:00,False
+2026-01-25,13:36:00,debit,arctos coffee,-6.0,Edith,2026-01-25 13:36:00,13,Sunday,True,True,2026-01-25 13:30:00,False
+2026-01-26,11:58:00,debit,ud qdoba hc qdoba,-12.35,Edith,2026-01-26 11:58:00,11,Monday,False,False,2026-01-26 11:30:00,False
+2026-01-28,11:19:00,debit,thomas hammer,-2.13,Edith,2026-01-28 11:19:00,11,Wednesday,False,True,2026-01-28 11:00:00,True
+2026-01-28,16:25:00,debit,ud qdoba hc qdoba,-5.95,Edith,2026-01-28 16:25:00,16,Wednesday,False,False,2026-01-28 16:00:00,False
+2026-01-29,11:47:00,debit,ud qdoba hc qdoba,-12.65,Edith,2026-01-29 11:47:00,11,Thursday,False,False,2026-01-29 11:30:00,False
+2026-01-30,12:19:00,debit,bbone pita pit pita pit,-14.6,Edith,2026-01-30 12:19:00,12,Friday,False,False,2026-01-30 12:00:00,True
+2026-01-31,00:59:00,debit,bbone domino's domino's mission,-5.44,Edith,2026-01-31 00:59:00,0,Saturday,True,False,2026-01-31 00:30:00,False
+2026-02-02,09:11:00,debit,ud sodexo vending api sodexo vending api 2,-2.75,Edith,2026-02-02 09:11:00,9,Monday,False,False,2026-02-02 09:00:00,False
+2026-02-02,12:32:00,debit,ud qdoba hc qdoba,-12.35,Edith,2026-02-02 12:32:00,12,Monday,False,False,2026-02-02 12:30:00,False
+2026-02-02,16:06:00,debit,ud sodexo vending api sodexo vending api 2,-2.25,Edith,2026-02-02 16:06:00,16,Monday,False,False,2026-02-02 16:00:00,False
+2026-02-03,10:24:00,debit,ud sodexo vending api sodexo vending api 2,-2.75,Edith,2026-02-03 10:24:00,10,Tuesday,False,False,2026-02-03 10:00:00,True
+2026-02-03,10:24:00,debit,ud sodexo vending api sodexo vending api 2,-4.5,Edith,2026-02-03 10:24:00,10,Tuesday,False,False,2026-02-03 10:00:00,True
+2026-02-04,12:54:00,debit,ud qdoba hc qdoba,-12.35,Edith,2026-02-04 12:54:00,12,Wednesday,False,False,2026-02-04 12:30:00,False
+2026-02-04,16:35:00,debit,ud sodexo vending api sodexo vending api 2,-2.75,Edith,2026-02-04 16:35:00,16,Wednesday,False,False,2026-02-04 16:30:00,False
+2026-02-04,22:22:00,debit,ud sodexo vending api sodexo vending api 2,-3.25,Edith,2026-02-04 22:22:00,22,Wednesday,False,False,2026-02-04 22:00:00,False
+2026-02-05,10:54:00,debit,arctos coffee,-11.99,Edith,2026-02-05 10:54:00,10,Thursday,False,True,2026-02-05 10:30:00,True
+2026-02-05,13:43:00,debit,arctos coffee,-6.0,Edith,2026-02-05 13:43:00,13,Thursday,False,True,2026-02-05 13:30:00,False
+2026-02-06,09:02:00,debit,ud sodexo vending api sodexo vending api 2,-3.5,Edith,2026-02-06 09:02:00,9,Friday,False,False,2026-02-06 09:00:00,False
+2026-02-06,19:43:00,debit,bbone otori sushi otori sushi,-36.0,Edith,2026-02-06 19:43:00,19,Friday,False,False,2026-02-06 19:30:00,False
+2026-02-06,20:55:00,debit,bbone froyoearth froyo earth - hamilton,-6.78,Edith,2026-02-06 20:55:00,20,Friday,False,False,2026-02-06 20:30:00,False
+2026-02-07,14:00:00,debit,arctos coffee,-12.54,Edith,2026-02-07 14:00:00,14,Saturday,True,True,2026-02-07 14:00:00,False
+2026-02-08,19:21:00,debit,ud sodexo vending api sodexo vending api 2,-2.75,Edith,2026-02-08 19:21:00,19,Sunday,True,False,2026-02-08 19:00:00,False
+2026-02-08,21:12:00,debit,bbone froyoearth froyo earth - hamilton,-5.62,Edith,2026-02-08 21:12:00,21,Sunday,True,False,2026-02-08 21:00:00,False
+2026-02-10,09:28:00,debit,ud iggys market @ iggys 2,-5.8,Edith,2026-02-10 09:28:00,9,Tuesday,False,False,2026-02-10 09:00:00,False
+2026-02-10,15:27:00,debit,ud qdoba hc qdoba,-11.65,Edith,2026-02-10 15:27:00,15,Tuesday,False,False,2026-02-10 15:00:00,False
+2026-02-10,22:28:00,debit,ud iggys market @ iggys kiosk 2,-3.0,Edith,2026-02-10 22:28:00,22,Tuesday,False,False,2026-02-10 22:00:00,False
+2026-02-14,13:44:00,debit,bbone pita pit pita pit,-14.6,Edith,2026-02-14 13:44:00,13,Saturday,True,False,2026-02-14 13:30:00,False
+2026-02-14,14:40:00,debit,arctos coffee,-6.54,Edith,2026-02-14 14:40:00,14,Saturday,True,True,2026-02-14 14:30:00,False
+2026-02-15,21:35:00,debit,bbone houston tx hot chicken bdb houston tx hot chicken,-14.27,Edith,2026-02-15 21:35:00,21,Sunday,True,False,2026-02-15 21:30:00,False
+2026-02-16,12:43:00,debit,arctos coffee,-13.62,Edith,2026-02-16 12:43:00,12,Monday,False,True,2026-02-16 12:30:00,False
+2026-02-16,16:44:00,debit,arctos coffee,-7.63,Edith,2026-02-16 16:44:00,16,Monday,False,True,2026-02-16 16:30:00,False
+2026-02-17,21:07:00,debit,_ ud iggys market @ iggys 2,-4.9,Edith,2026-02-17 21:07:00,21,Tuesday,False,False,2026-02-17 21:00:00,False
+2026-02-18,08:54:00,debit,ud sodexo vending api sodexo vending api 2,-4.5,Edith,2026-02-18 08:54:00,8,Wednesday,False,False,2026-02-18 08:30:00,False
+2026-02-18,09:08:00,debit,ud sodexo vending api sodexo vending api 2,-2.75,Edith,2026-02-18 09:08:00,9,Wednesday,False,False,2026-02-18 09:00:00,False
+2026-02-18,21:01:00,debit,ud iggys market @ iggys 2,-2.6,Edith,2026-02-18 21:01:00,21,Wednesday,False,False,2026-02-18 21:00:00,False
+2026-02-19,09:52:00,debit,arctos coffee,-14.17,Edith,2026-02-19 09:52:00,9,Thursday,False,True,2026-02-19 09:30:00,True
+2026-02-19,21:49:00,debit,ud sodexo vending api sodexo vending api 2,-4.0,Edith,2026-02-19 21:49:00,21,Thursday,False,False,2026-02-19 21:30:00,False
+2026-02-20,13:12:00,debit,bbone uoni bubble tea bdb uoni bubble tea,-8.99,Edith,2026-02-20 13:12:00,13,Friday,False,False,2026-02-20 13:00:00,False
+2026-02-20,22:02:00,debit,bbone froyoearth froyo earth - hamilton,-5.02,Edith,2026-02-20 22:02:00,22,Friday,False,False,2026-02-20 22:00:00,False
+2026-02-21,12:53:00,debit,arctos coffee,-16.72,Edith,2026-02-21 12:53:00,12,Saturday,True,True,2026-02-21 12:30:00,True
+2026-02-22,14:58:00,debit,arctos coffee,-14.72,Edith,2026-02-22 14:58:00,14,Sunday,True,True,2026-02-22 14:30:00,True
+2026-02-23,16:33:00,debit,ud sodexo vending api sodexo vending api 2,-2.75,Edith,2026-02-23 16:33:00,16,Monday,False,False,2026-02-23 16:30:00,False
+2026-02-24,18:39:00,debit,bbone otori sushi otori sushi,-16.37,Edith,2026-02-24 18:39:00,18,Tuesday,False,False,2026-02-24 18:30:00,False
+2026-02-24,19:40:00,debit,bbone uoni bubble tea bdb uoni bubble tea,-10.3,Edith,2026-02-24 19:40:00,19,Tuesday,False,False,2026-02-24 19:30:00,False
+2026-02-25,14:23:00,debit,ud qdoba hc qdoba,-12.35,Edith,2026-02-25 14:23:00,14,Wednesday,False,False,2026-02-25 14:00:00,False
+2026-02-26,19:50:00,debit,bbone domino's domino's mission,-19.63,Edith,2026-02-26 19:50:00,19,Thursday,False,False,2026-02-26 19:30:00,False
+2026-02-27,13:09:00,debit,ud iggys market @ iggys 2,-2.6,Edith,2026-02-27 13:09:00,13,Friday,False,False,2026-02-27 13:00:00,False
+2026-03-02,12:49:00,debit,ud qdoba hc qdoba,-12.35,Edith,2026-03-02 12:49:00,12,Monday,False,False,2026-03-02 12:30:00,False
+2026-03-02,14:22:00,debit,ud iggys market @ iggys 2,-4.2,Edith,2026-03-02 14:22:00,14,Monday,False,False,2026-03-02 14:00:00,False
+2026-03-03,18:56:00,debit,ud bulldog bulldog cpos 2,-11.3,Edith,2026-03-03 18:56:00,18,Tuesday,False,False,2026-03-03 18:30:00,False
+2026-03-05,09:53:00,debit,arctos coffee,-8.18,Edith,2026-03-05 09:53:00,9,Thursday,False,True,2026-03-05 09:30:00,True
+2026-03-06,12:28:00,debit,arctos coffee,-14.72,Edith,2026-03-06 12:28:00,12,Friday,False,True,2026-03-06 12:00:00,True
+2026-03-14,18:16:00,debit,bbone otori sushi otori sushi,-17.46,Edith,2026-03-14 18:16:00,18,Saturday,True,False,2026-03-14 18:00:00,False
+2026-03-15,12:27:00,debit,arctos coffee,-13.62,Edith,2026-03-15 12:27:00,12,Sunday,True,True,2026-03-15 12:00:00,False
+2026-03-15,17:04:00,debit,arctos coffee,-6.54,Edith,2026-03-15 17:04:00,17,Sunday,True,True,2026-03-15 17:00:00,False
+2026-03-17,12:06:00,debit,ud qdoba hc qdoba,-12.35,Edith,2026-03-17 12:06:00,12,Tuesday,False,False,2026-03-17 12:00:00,False
+2026-03-18,18:57:00,debit,bbone otori sushi otori sushi,-16.37,Edith,2026-03-18 18:57:00,18,Wednesday,False,False,2026-03-18 18:30:00,False
+2026-03-19,09:55:00,debit,arctos coffee,-8.18,Edith,2026-03-19 09:55:00,9,Thursday,False,True,2026-03-19 09:30:00,True
+2026-03-19,09:57:00,debit,arctos coffee,-4.9,Edith,2026-03-19 09:57:00,9,Thursday,False,True,2026-03-19 09:30:00,True
+2026-03-20,21:12:00,debit,bbone mod pizza mod pizza,-14.39,Edith,2026-03-20 21:12:00,21,Friday,False,False,2026-03-20 21:00:00,False
+2026-03-22,14:52:00,debit,arctos coffee,-14.17,Edith,2026-03-22 14:52:00,14,Sunday,True,True,2026-03-22 14:30:00,False
+2026-03-23,10:03:00,debit,ud sodexo vending api sodexo vending api 2,-3.5,Edith,2026-03-23 10:03:00,10,Monday,False,False,2026-03-23 10:00:00,False
+2026-03-23,15:21:00,debit,ud sodexo vending api sodexo vending api 2,-2.75,Edith,2026-03-23 15:21:00,15,Monday,False,False,2026-03-23 15:00:00,False
+2026-03-23,15:41:00,debit,ud qdoba hc qdoba,-12.35,Edith,2026-03-23 15:41:00,15,Monday,False,False,2026-03-23 15:30:00,False
+2026-03-23,16:24:00,debit,ud iggys market @ iggys 2,-4.2,Edith,2026-03-23 16:24:00,16,Monday,False,False,2026-03-23 16:00:00,False
+2026-03-24,13:50:00,debit,ud sodexo vending api sodexo vending api 2,-4.5,Edith,2026-03-24 13:50:00,13,Tuesday,False,False,2026-03-24 13:30:00,False
+2026-03-25,19:49:00,debit,bbone otori sushi otori sushi,-16.37,Edith,2026-03-25 19:49:00,19,Wednesday,False,False,2026-03-25 19:30:00,False
+2026-03-26,10:05:00,debit,arctos coffee,-16.35,Edith,2026-03-26 10:05:00,10,Thursday,False,True,2026-03-26 10:00:00,False
+2026-03-28,13:42:00,debit,arctos coffee,-14.99,Edith,2026-03-28 13:42:00,13,Saturday,True,True,2026-03-28 13:30:00,False
+2026-03-28,14:46:00,debit,arctos coffee,-6.0,Edith,2026-03-28 14:46:00,14,Saturday,True,True,2026-03-28 14:30:00,False
+2026-03-29,13:58:00,debit,arctos coffee,-14.99,Edith,2026-03-29 13:58:00,13,Sunday,True,True,2026-03-29 13:30:00,False
+2026-03-29,17:07:00,debit,arctos coffee,-12.54,Edith,2026-03-29 17:07:00,17,Sunday,True,True,2026-03-29 17:00:00,False
+2026-03-30,14:26:00,debit,ud qdoba hc qdoba,-12.35,Edith,2026-03-30 14:26:00,14,Monday,False,False,2026-03-30 14:00:00,False
+2026-03-30,20:54:00,debit,ud iggys market @ iggys 2,-4.0,Edith,2026-03-30 20:54:00,20,Monday,False,False,2026-03-30 20:30:00,False
+2026-04-02,15:24:00,debit,ud iggys market @ iggys 2,-6.2,Edith,2026-04-02 15:24:00,15,Thursday,False,False,2026-04-02 15:00:00,False
+2026-04-03,16:38:00,debit,follett tia follett tia,-48.03,Edith,2026-04-03 16:38:00,16,Friday,False,False,2026-04-03 16:30:00,False
+2026-04-05,15:44:00,debit,arctos coffee,-14.99,Edith,2026-04-05 15:44:00,15,Sunday,True,True,2026-04-05 15:30:00,False
+2026-04-05,16:34:00,debit,arctos coffee,-1.0,Edith,2026-04-05 16:34:00,16,Sunday,True,True,2026-04-05 16:30:00,False
+2026-04-07,16:52:00,debit,ud qdoba hc qdoba,-6.55,Edith,2026-04-07 16:52:00,16,Tuesday,False,False,2026-04-07 16:30:00,False
+2026-04-08,17:12:00,debit,ud iggys market @ iggys 2,-5.7,Edith,2026-04-08 17:12:00,17,Wednesday,False,False,2026-04-08 17:00:00,False
+2026-04-09,10:51:00,debit,arctos coffee,-14.17,Edith,2026-04-09 10:51:00,10,Thursday,False,True,2026-04-09 10:30:00,False
+2026-04-09,17:00:00,debit,ud iggys market @ iggys 2,-7.7,Edith,2026-04-09 17:00:00,17,Thursday,False,False,2026-04-09 17:00:00,False
+2026-04-10,12:42:00,debit,ud qdoba hc qdoba,-15.1,Edith,2026-04-10 12:42:00,12,Friday,False,False,2026-04-10 12:30:00,False
+2026-04-11,13:30:00,debit,arctos coffee,-7.63,Edith,2026-04-11 13:30:00,13,Saturday,True,True,2026-04-11 13:30:00,False
+2026-04-11,15:44:00,debit,arctos coffee,-6.81,Edith,2026-04-11 15:44:00,15,Saturday,True,True,2026-04-11 15:30:00,False
+2026-04-12,13:22:00,debit,arctos coffee,-14.44,Edith,2026-04-12 13:22:00,13,Sunday,True,True,2026-04-12 13:00:00,False
+2026-04-12,20:46:00,debit,ud sodexo vending api sodexo vending api 2,-2.75,Edith,2026-04-12 20:46:00,20,Sunday,True,False,2026-04-12 20:30:00,False
+2026-04-13,17:05:00,debit,ud iggys market @ iggys 2,-7.6,Edith,2026-04-13 17:05:00,17,Monday,False,False,2026-04-13 17:00:00,False
