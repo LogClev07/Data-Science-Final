@@ -22,7 +22,7 @@ This project analyzes personal Zagcard transaction data to identify patterns in 
 ## Data Preparation
 - Removed unnecessary columns (e.g., `source_pdf`)  
 - Standardized location names  
-- Created features: `hour`, `is_weekend`, `together`, `IsCoffee`  
+- Created features: `hour`, `is_weekend`, `together`, `is_coffee`  
 - Dropped `remaining_balance_usd` due to inconsistencies  
 
 ---
@@ -34,7 +34,7 @@ This project analyzes personal Zagcard transaction data to identify patterns in 
 Features used:
 - hour, is_weekend, together, amount_usd  
 Target:
-- IsCoffee  
+- is_coffee  
 
 ---
 
